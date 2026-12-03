@@ -20,13 +20,40 @@
     if (Array.isArray(saved) && saved.length === 20 && saved.every(v => v === null || Number.isInteger(v) && v >= -3 && v <= 3)) answers = saved;
   } catch (_) { /* Private browsing may disable storage. */ }
 
-  const assetsReady = Promise.all([0, 1, 2, 3].map(sheet => new Promise(resolve => {
-    const img = new Image();
-    img.onload = () => resolve(true);
-    img.onerror = () => resolve(false);
-    img.src = `assets/sprites/agents-${sheet}.webp`;
-  })));
-  globalThis.URA_READY = Promise.all([document.fonts.ready, assetsReady]);
+  const imagePromises = new Map();
+  function preloadSheet(sheet) {
+    if (imagePromises.has(sheet)) return imagePromises.get(sheet);
+    const promise = new Promise(resolve => {
+      const image = new Image();
+      image.onload = () => resolve(true);
+      image.onerror = () => {
+        document.documentElement.classList.add('no-avif');
+        image.onerror = () => resolve(false);
+        image.src = `assets/sprites/agents-v2-${sheet}.webp`;
+      };
+      image.src = `assets/sprites/agents-v2-${sheet}.avif`;
+    });
+    imagePromises.set(sheet, promise);
+    return promise;
+  }
+  const requestedType = new URLSearchParams(location.search).get('type');
+  const linkedType = types.find(type => type.code === requestedType);
+  const initialSheets = linkedType ? [Math.floor(linkedType.id / 4)] : [];
+  const heroImage = $('hero-image');
+  const heroReady = new Promise(resolve => {
+    const fallback = () => {
+      const source = heroImage.closest('picture').querySelector('source');
+      if (source) source.remove();
+      else resolve(false);
+    };
+    heroImage.addEventListener('load', () => resolve(true), { once: true });
+    heroImage.addEventListener('error', fallback);
+    if (heroImage.complete) {
+      if (heroImage.naturalWidth) resolve(true);
+      else fallback();
+    }
+  });
+  globalThis.URA_READY = Promise.all([document.fonts.ready, heroReady, ...initialSheets.map(preloadSheet)]);
 
   function persist() {
     try { sessionStorage.setItem(storageKey, JSON.stringify(answers)); } catch (_) {}
@@ -41,7 +68,7 @@
     ['home', 'quiz', 'analysis', 'result'].forEach(name => { $(`${name}-screen`).hidden = name !== next; });
     $('home-button').hidden = next === 'home' || next === 'analysis';
     $('home-button').setAttribute('aria-label', next === 'quiz' ? '診断を終了してトップへ' : 'トップへ');
-    document.querySelector('meta[name="theme-color"]').content = next === 'quiz' || next === 'result' ? '#f1eee7' : next === 'analysis' ? '#020b15' : '#111112';
+    document.querySelector('meta[name="theme-color"]').content = next === 'analysis' ? '#03080e' : '#ffffff';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }
   function clearResultURL() {
@@ -57,7 +84,7 @@
   }
   function refreshStartLabel() {
     const resumable = answeredCount() > 0;
-    $('start-button').innerHTML = `${resumable ? '診断を再開する' : '診断をはじめる'}<span class="button-plus" aria-hidden="true">＋</span>`;
+    $('start-button').textContent = resumable ? '診断を再開する' : '診断をはじめる';
   }
   function start(restart = false) {
     if (restart) { answers = Array(20).fill(null); persist(); }
@@ -71,8 +98,10 @@
   function renderQuestion(focus = false) {
     const question = questions[index];
     const count = answeredCount();
-    $('question-area').classList.remove('switching');
-    $('question-number').textContent = `QUESTION ${String(index + 1).padStart(2, '0')}`;
+    $('question-area').classList.remove('question-enter');
+    void $('question-area').offsetWidth;
+    $('question-area').classList.add('question-enter');
+    $('question-number').textContent = `第${String(index + 1).padStart(2, '0')}問`;
     $('question-text').textContent = question.text;
     $('answered-count').textContent = count;
     $('quiz-progress').setAttribute('aria-valuenow', count);
@@ -81,7 +110,7 @@
     const labels = ['とてもそう思う', 'そう思う', 'ややそう思う', 'どちらでもない', 'あまりそう思わない', 'そう思わない', 'まったくそう思わない'];
     const sizes = [70, 58, 46, 35, 46, 58, 70];
     $('answer-scale').innerHTML = [3, 2, 1, 0, -1, -2, -3].map((value, i) => {
-      const choice = value > 0 ? '#b9473d' : value < 0 ? '#477d7e' : '#95958d';
+      const choice = value > 0 ? '#e60012' : value < 0 ? '#252525' : '#999999';
       return `<label class="answer-option" style="--size:${sizes[i]}px;--choice:${choice}" title="${labels[i]}"><input type="radio" name="answer-${question.id}" value="${value}" aria-label="${labels[i]}" ${answers[index] === value ? 'checked' : ''}><span class="answer-dot" aria-hidden="true"></span></label>`;
     }).join('');
     $('answer-scale').querySelectorAll('input').forEach(input => {
@@ -98,7 +127,7 @@
     $('finish-button').disabled = answeredCount() !== 20;
     $('next-button').hidden = last || !selected;
     $('quiz-hint').hidden = selected || last;
-    $('quiz-hint').textContent = '直感で、あなたらしく。';
+    $('quiz-hint').textContent = '';
   }
   function selectAnswer(value) {
     if (view !== 'quiz') return;
@@ -130,12 +159,15 @@
     setView('analysis');
     $('analysis-percent').textContent = '00';
     $('analysis-fill').style.width = '0%';
-    $('analysis-status').textContent = '回答パターンを照合';
+    $('analysis-status').textContent = '照合中';
     $('analysis-title').setAttribute('tabindex', '-1');
     $('analysis-title').focus({ preventScroll: true });
     runAnalysis(result);
   }
   function runAnalysis(result) {
+    const imageReady = preloadSheet(Math.floor(result.type.id / 4));
+    $('answer-matrix').innerHTML = answers.map(value => `<span style="--bar:${36 + Math.abs(value) * 39}px"></span>`).join('');
+    const bars = [...$('answer-matrix').children];
     const canvas = $('scan-canvas');
     const context = canvas.getContext('2d');
     const rect = canvas.getBoundingClientRect();
@@ -145,46 +177,40 @@
     context.scale(dpr, dpr);
     const w = rect.width, h = rect.height;
     const started = performance.now();
-    const duration = reducedMotion.matches ? 1100 : config.analysisDuration;
-    const seed = answers.reduce((sum, answer, i) => sum + (answer + 4) * (i + 1), 0);
-    const statuses = ['回答パターンを照合', '行動特性を解析', '強みの組み合わせを照合', '裏タイプを特定', '解析完了'];
-    let lastDraw = 0, lastStatus = -1;
+    const duration = reducedMotion.matches ? 700 : config.analysisDuration;
+    let lastDraw = 0, scanned = -1;
     const frame = now => {
       if (view !== 'analysis') return;
       const ratio = Math.min(1, (now - started) / duration);
-      const percent = Math.floor(100 * (1 - Math.pow(1 - ratio, 1.25)));
+      const percent = Math.floor(ratio * 100);
       $('analysis-percent').textContent = String(percent).padStart(2, '0');
       $('analysis-fill').style.width = `${percent}%`;
-      const statusIndex = Math.min(4, Math.floor(percent / 25));
-      if (statusIndex !== lastStatus) { $('analysis-status').textContent = statuses[statusIndex]; lastStatus = statusIndex; }
-      if (!reducedMotion.matches && now - lastDraw > 70) {
+      const count = Math.min(20, Math.floor(ratio * 21));
+      if (count !== scanned) {
+        bars.forEach((bar, i) => bar.classList.toggle('scanned', i < count));
+        $('analysis-status').textContent = count === 20 ? '判定完了' : `${count} / 20 問`;
+        scanned = count;
+      }
+      if (!reducedMotion.matches && now - lastDraw > 50) {
         context.clearRect(0, 0, w, h);
-        context.strokeStyle = '#3d98c512';context.lineWidth = 1;
-        for (let x = 24; x < w; x += 48) { context.beginPath(); context.moveTo(x, 0); context.lineTo(x, h); context.stroke(); }
-        for (let y = 24; y < h; y += 48) { context.beginPath(); context.moveTo(0, y); context.lineTo(w, y); context.stroke(); }
-        context.font = '9px monospace';
-        for (let col = 0; col < Math.floor(w / 75); col++) {
-          const x = 18 + col * 75;
-          for (let row = 0; row < 6; row++) {
-            const y = ((now / 34 + col * 63 + row * 95) % (h + 90)) - 40;
-            const text = ((seed * (col + 3) * (row + 7) + Math.floor(now / 190)) % 65536).toString(16).padStart(4, '0').toUpperCase();
-            context.fillStyle = `rgba(91,190,240,${x > w * .24 && x < w * .76 ? .08 : .38})`;
-            context.fillText(text, x, y);
-          }
-        }
-        const scanY = (ratio * h * 2) % h;
-        context.strokeStyle = '#6accff25';context.beginPath();context.moveTo(0, scanY);context.lineTo(w, scanY);context.stroke();
+        const x0 = w * .08, width = w * .84, y0 = h * .34;
+        context.strokeStyle = '#5da7d212'; context.lineWidth = 1;
+        for (let i = 0; i < 5; i++) {const y = y0 - 80 + i * 40;context.beginPath();context.moveTo(x0,y);context.lineTo(x0+width,y);context.stroke();}
+        context.strokeStyle = '#b5e4ff50';context.beginPath();
+        answers.slice(0, Math.max(1, count)).forEach((value,i) => {const x=x0+i*width/19,y=y0-value*19;i===0?context.moveTo(x,y):context.lineTo(x,y)});
+        context.stroke();
+        const x = x0 + ratio * width;
+        context.strokeStyle = '#8bd5ff55';context.beginPath();context.moveTo(x,h*.14);context.lineTo(x,h*.48);context.stroke();
         lastDraw = now;
       }
       if (ratio < 1) animationFrame = requestAnimationFrame(frame);
-      else { animationFrame = null; showResult(result.type); }
+      else { animationFrame = null; imageReady.then(() => { if (view === 'analysis') showResult(result.type); }); }
     };
     animationFrame = requestAnimationFrame(frame);
   }
   function showResult(type, updateURL = true) {
     currentType = type;
     setView('result');
-    $('result-screen').style.setProperty('--type-color', type.color);
     $('result-name').textContent = type.name;
     const portrait = $('result-portrait');
     portrait.className = `portrait sprite-${Math.floor(type.id / 4)} cell-${type.id % 4}`;
@@ -208,7 +234,7 @@
     if (!currentType) return;
     const url = new URL(config.siteUrl || location.href);
     url.searchParams.set('type', currentType.code);
-    const text = `私の裏タイプは「${currentType.name}」。あなたは何者？ #裏適性診断`;
+    const text = `裏適性診断の結果は「${currentType.name}」でした。 #裏適性診断`;
     if (navigator.share) {
       try { await navigator.share({ title: '裏適性診断', text, url: url.href }); return; }
       catch (error) { if (error.name === 'AbortError') return; }
@@ -254,7 +280,5 @@
     }
   });
   refreshStartLabel();
-  const requestedType = new URLSearchParams(location.search).get('type');
-  const linkedType = types.find(type => type.code === requestedType);
   if (linkedType) showResult(linkedType, false);
 })();

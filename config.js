@@ -2,5 +2,5 @@
 globalThis.URA_CONFIG = Object.freeze({
   lineUrl: '',
   siteUrl: 'https://159265moneys.github.io/uratekisei-diagnosis/',
-  analysisDuration: 4600
+  analysisDuration: 2400
 });

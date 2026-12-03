@@ -2,28 +2,28 @@
   "assets": [
     {
       "id": "feed-01",
-      "title": "任務と評価",
+      "title": "仕事と扱い",
       "width": 1080,
       "height": 1350,
       "file": "exports/feed-01.png"
     },
     {
       "id": "feed-02",
-      "title": "助かったの代償",
+      "title": "助かったの数だけ",
       "width": 1080,
       "height": 1350,
       "file": "exports/feed-02.png"
     },
     {
       "id": "feed-03",
-      "title": "まだ機密",
+      "title": "履歴書は表の顔",
       "width": 1080,
       "height": 1350,
       "file": "exports/feed-03.png"
     },
     {
       "id": "carousel-01",
-      "title": "裏の顔",
+      "title": "履歴書は表の顔",
       "width": 1080,
       "height": 1080,
       "file": "exports/carousel-01.png"
@@ -51,14 +51,14 @@
     },
     {
       "id": "carousel-05",
-      "title": "次の職場へ",
+      "title": "あなたならどう答える",
       "width": 1080,
       "height": 1080,
       "file": "exports/carousel-05.png"
     },
     {
       "id": "og",
-      "title": "その才能、まだ機密。",
+      "title": "裏適性診断",
       "width": 1200,
       "height": 630,
       "file": "exports/og-image.png"

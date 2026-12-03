@@ -77,6 +77,6 @@ test('scoring does not mutate answers, and all result cards have complete sample
 });
 
 test('faction mapping is consistent with the two declared primary axes', () => {
-  const factions = { QX: '潜行班', QK: '守備班', HX: '情報班', HK: '共創班' };
+  const factions = { QX: '潜行班', QK: '守備班', HX: '情報班', HK: '一門' };
   for (const type of types) assert.equal(type.faction, factions[type.code.slice(0, 2)]);
 });

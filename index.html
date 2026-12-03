@@ -3,92 +3,72 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#111112">
-  <meta name="description" content="その才能、まだ機密。20の質問から、あなたの裏の仕事タイプが見えてくる。全16タイプの裏適性診断。">
-  <meta property="og:title" content="裏適性診断｜その才能、まだ機密。">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="20問でわかる、あなたの仕事の裏タイプ。全16タイプの裏適性診断。">
+  <meta property="og:title" content="裏適性診断｜履歴書は、表の顔。">
   <meta property="og:description" content="20の質問。16の裏タイプ。あなたは何者？">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://159265moneys.github.io/uratekisei-diagnosis/exports/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
-  <title>裏適性診断｜その才能、まだ機密。</title>
+  <title>裏適性診断｜履歴書は、表の顔。</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/NotoSansJP-Variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <script defer src="config.js"></script>
-  <script defer src="data.js"></script>
-  <script defer src="app.js"></script>
+  <link rel="preload" href="assets/fonts/NotoSansJP-Critical.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script defer src="config.js?v=2"></script>
+  <script defer src="data.js?v=2"></script>
+  <script defer src="app.js?v=2"></script>
 </head>
 <body data-view="home">
   <a class="skip-link" href="#main">メインへ</a>
   <header class="site-header">
-    <a class="brand" href="./" aria-label="裏適性診断 トップ"><span class="brand-mark" aria-hidden="true">裏</span><span>裏適性診断<small>URATEKISEI</small></span></a>
-    <span class="header-label">THE OTHER SIDE OF YOU.</span>
+    <a class="brand" href="./" aria-label="裏適性診断 トップ">裏適性診断</a>
     <button class="icon-button header-home" id="home-button" aria-label="診断を終了してトップへ" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
   </header>
   <main id="main">
     <section class="screen hero" id="home-screen" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <div class="hero-kicker"><span class="red-rule"></span>あなたの、もうひとつの顔。</div>
-        <h1 id="hero-title">その才能、<br><em>まだ機密。</em></h1>
-        <p class="hero-sub">仕事の顔には、裏がある。</p>
-        <div class="hero-action">
-          <div class="hero-meta"><span><b>20</b> QUESTIONS</span><i></i><span><b>16</b> TYPES</span></div>
-          <button class="button button-red start-button" id="start-button">診断をはじめる<span class="button-plus" aria-hidden="true">＋</span></button>
-          <p class="hero-footnote">無料・登録なしでタイプがわかる</p>
-        </div>
-      </div>
+      <div class="hero-copy"><p class="hero-kicker">履歴書は、表の顔。</p><h1 id="hero-title" aria-label="裏適性診断"><span class="title-main" aria-hidden="true">裏適性</span><span class="title-aside" aria-hidden="true">診<br>断</span></h1></div>
       <div class="hero-art" aria-hidden="true">
-        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
-        <span class="hero-kanji">裏</span>
-        <span class="art-cross cross-one">＋</span><span class="art-cross cross-two">＋</span>
-        <div class="hero-agent hero-agent-roman portrait sprite-1 cell-0"></div>
-        <div class="hero-agent hero-agent-loyal portrait sprite-0 cell-1"></div>
-        <div class="hero-agent hero-agent-mochi portrait sprite-1 cell-1"></div>
-        <div class="hero-agent hero-agent-polite portrait sprite-0 cell-0"></div>
-        <div class="hero-art-shadow"></div>
-        <span class="hero-art-caption">IDENTITY : UNKNOWN</span>
-        <div class="hero-colors"><i></i><i></i><i></i><i></i></div>
+        <picture class="hero-ensemble"><source srcset="assets/sprites/hero-gekiga.avif" type="image/avif"><img id="hero-image" src="assets/sprites/hero-gekiga.webp" width="1536" height="1024" alt="" fetchpriority="high" decoding="async"></picture>
       </div>
-      <div class="hero-bottom"><span>性格の、さらに奥へ。</span><span>自分を知るエンタメ診断</span></div>
+      <div class="hero-action"><p class="hero-meta"><span>全<b>20</b>問</span><span><b>16</b>タイプ</span></p><button class="button button-ink start-button" id="start-button">診断をはじめる</button><p class="hero-footnote">無料・登録不要</p></div>
+      <p class="hero-bottom">自己理解のためのエンタメ診断</p>
     </section>
 
     <section class="screen quiz" id="quiz-screen" aria-labelledby="question-text" hidden>
-      <div class="quiz-topline"><span class="section-label">IDENTITY CHECK</span><span class="question-count"><b id="answered-count">0</b><span>/ 20</span></span></div>
+      <div class="quiz-topline"><span class="section-label">回答</span><span class="question-count"><b id="answered-count">0</b><span>/ 20</span></span></div>
       <div class="progress-track" role="progressbar" aria-label="回答の進捗" aria-valuemin="0" aria-valuemax="20" aria-valuenow="0" id="quiz-progress"><span id="progress-fill"></span></div>
       <div class="question-area" id="question-area">
-        <span class="question-number" id="question-number">QUESTION 01</span>
+        <span class="question-number sr-only" id="question-number">第01問</span>
         <h1 id="question-text" tabindex="-1"></h1>
         <fieldset class="answer-field" id="answer-field"><legend class="sr-only">この文章はあなたに当てはまりますか</legend>
           <div class="scale-captions" aria-hidden="true"><span>そう思う</span><span>そう思わない</span></div>
           <div class="answer-scale" id="answer-scale"></div>
-          <div class="scale-under" aria-hidden="true"><span>AGREE</span><span>どちらでもない</span><span>DISAGREE</span></div>
+          <div class="scale-under" aria-hidden="true">どちらでもない</div>
         </fieldset>
       </div>
-      <div class="quiz-controls"><button class="text-button" id="back-button">ひとつ戻る</button><span class="quiz-hint" id="quiz-hint">直感で、あなたらしく。</span><button class="button button-ink" id="next-button" hidden>次へ</button><button class="button button-red finish-button" id="finish-button" hidden>診断完了</button></div>
-      <div class="quiz-bottom-mark" aria-hidden="true">裏</div>
+      <div class="quiz-controls"><button class="text-button" id="back-button">ひとつ戻る</button><span class="quiz-hint" id="quiz-hint"></span><button class="button button-ink" id="next-button" hidden>次へ</button><button class="button button-red finish-button" id="finish-button" hidden>診断完了</button></div>
     </section>
 
     <section class="screen analysis" id="analysis-screen" aria-labelledby="analysis-title" hidden>
       <canvas id="scan-canvas" aria-hidden="true"></canvas>
-      <div class="analysis-top"><span>IDENTITY ANALYSIS</span><span>20 / 20 LOADED</span></div>
-      <div class="scan-center"><div class="scan-ring ring-a"></div><div class="scan-ring ring-b"></div><div class="scan-reticle"></div><span class="scan-glyph" aria-hidden="true">裏</span></div>
-      <div class="analysis-copy"><p class="mono">DECODING YOUR OTHER SIDE</p><h1 id="analysis-title">裏の才能を、解析中。</h1><div class="analysis-percent"><span id="analysis-percent">00</span><small>%</small></div><div class="analysis-track"><span id="analysis-fill"></span></div><p id="analysis-status" role="status">回答パターンを照合</p></div>
-      <div class="analysis-bottom"><span>PERSONALITY / CAPABILITY / POTENTIAL</span><span aria-hidden="true">0101 0011 1010</span></div>
+      <div class="analysis-top"><span>回答を照合中</span><span>20 / 20</span></div>
+      <div class="answer-matrix" id="answer-matrix" aria-hidden="true"></div>
+      <div class="analysis-copy"><h1 id="analysis-title">あなたの正体は。</h1><div class="analysis-percent"><span id="analysis-percent">00</span><small>%</small></div><div class="analysis-track"><span id="analysis-fill"></span></div><p id="analysis-status" role="status">照合中</p></div>
     </section>
 
     <section class="screen result" id="result-screen" aria-labelledby="result-name" hidden>
-      <div class="result-head"><span class="section-label">IDENTITY REVEALED</span><p>あなたの裏タイプは</p><h1 id="result-name" tabindex="-1"></h1></div>
-      <div class="result-visual"><div class="result-aura"></div><span class="result-watermark" aria-hidden="true">裏</span><div id="result-portrait" class="portrait" role="img"></div><span class="result-seal" aria-hidden="true">判明</span></div>
+      <div class="result-head"><p>あなたは</p><h1 id="result-name" tabindex="-1"></h1></div>
+      <div class="result-visual"><div id="result-portrait" class="portrait" role="img"></div></div>
       <div class="locked-report">
         <div class="report-tabs" aria-hidden="true"><span>詳細</span><span>適職</span><span>適性年収</span><span>求人</span></div>
         <div class="locked-content" id="locked-content" inert aria-hidden="true"></div>
-        <div class="report-lock"><span class="lock-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg></span><p>その才能が活きる仕事まで。</p><button class="button button-line" id="line-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10.5c0-4.1-4-7.5-9-7.5s-9 3.4-9 7.5S7 18 12 18h.5l-.6 3 4.7-3.9c2.7-1.3 4.4-3.7 4.4-6.6Z"/></svg>LINEで全部見る</button><span class="report-small">年収・求人はサンプル</span></div>
+        <div class="report-lock"><span class="lock-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg></span><p>向いている仕事は？</p><button class="button button-line" id="line-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10.5c0-4.1-4-7.5-9-7.5s-9 3.4-9 7.5S7 18 12 18h.5l-.6 3 4.7-3.9c2.7-1.3 4.4-3.7 4.4-6.6Z"/></svg>LINEで全部見る</button><span class="report-small">年収・求人はサンプル</span></div>
       </div>
       <div class="result-actions"><button class="text-button" id="share-button">結果をシェア</button><span></span><button class="text-button" id="retry-button">もう一度診断</button></div>
       <p class="result-note">自己理解のためのエンタメ診断</p>
     </section>
   </main>
-  <dialog id="line-dialog" class="dialog" aria-labelledby="line-dialog-title"><form method="dialog"><button class="dialog-close icon-button" aria-label="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><span class="dialog-symbol" aria-hidden="true">＋</span><h2 id="line-dialog-title">LINE連携準備中</h2><button class="button button-ink">診断結果に戻る</button></form></dialog>
+  <dialog id="line-dialog" class="dialog" aria-labelledby="line-dialog-title"><form method="dialog"><button class="dialog-close icon-button" aria-label="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><h2 id="line-dialog-title">LINE連携準備中</h2><button class="button button-ink">診断結果に戻る</button></form></dialog>
   <dialog id="leave-dialog" class="dialog" aria-labelledby="leave-dialog-title"><form method="dialog"><h2 id="leave-dialog-title">診断を終了しますか？</h2><div class="dialog-actions"><button class="button button-ink" value="cancel">続ける</button><button class="button button-outline" value="leave">終了する</button></div></form></dialog>
   <div class="toast" id="toast" role="status" hidden></div>
   <noscript><p class="noscript">診断にはJavaScriptを有効にしてください。</p></noscript>

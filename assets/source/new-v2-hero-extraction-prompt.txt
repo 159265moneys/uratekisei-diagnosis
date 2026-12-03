@@ -1,0 +1,10 @@
+Use case: background-extraction.
+Edit this exact existing four-person Japanese gekiga group illustration. This is background removal ONLY.
+Remove the ENTIRE gray/black gradient background, gray halos, haze, glow, vignette and backdrop shadows from EVERY negative-space region, including:
+- all exterior area above and around the four heads and bodies;
+- upper central space between the left detective and central office worker;
+- spaces between the central worker and the right agent;
+- all small open gaps between figures, arms and body silhouettes that show the backdrop.
+All those negative-space pixels must become truly fully TRANSPARENT alpha 0. No residual gray or semi-transparent haze. No shadow on a floor, no background tone at all. This must work cleanly on a PURE WHITE website background without any gray halo or dark rectangular patch around the figures.
+PRESERVE the FOUR FIGURES EXACTLY: all faces and identities, poses, expressions, all hands and fingers, their positions and dimensions, black ink lines, delicate hatching, screentone dots, white skin highlights, white/light jacket, white shirts, folder, smartphone and the central small red tie. Every white area INSIDE the characters must remain WHITE and OPAQUE, not punched out to transparency. Preserve black clothing and black hair fully. Do not desaturate the red tie. Preserve the original 1536x1024 landscape framing, group composition and size.
+Produce a crisp, clean transparent cutout of the entire connected group with delicately anti-aliased hair and garment edges, but without any wide soft gray glow or background fringing. Do not redraw, stylize, change lighting, add detail, add outlines or move any person. Only extract the characters from the background. No white canvas, checkerboard pattern, background image, text, logos or border. True transparent PNG output.

@@ -14,7 +14,7 @@ const root=path.join(__dirname,'..');
  const ready=async()=>{await page.evaluate(()=>URA_READY)};
  const shot=async name=>page.screenshot({path:path.join(root,'exports',name),fullPage:true,animations:'disabled'});
  const view=async expected=>page.waitForFunction(v=>document.body.dataset.view===v,expected);
- const question=async number=>page.waitForFunction(n=>document.getElementById('question-number').textContent===`QUESTION ${String(n).padStart(2,'0')}`,number);
+ const question=async number=>page.waitForFunction(n=>document.getElementById('question-number').textContent===`第${String(n).padStart(2,'0')}問`,number);
  const overflow=async label=>{const sizes=await page.evaluate(()=>({w:innerWidth,s:document.documentElement.scrollWidth}));assert(sizes.s<=sizes.w+1,`${label} overflow ${sizes.s}/${sizes.w}`)};
  try {
   await page.goto(base);await ready();await overflow('mobile home');await shot('preview-mobile.png');

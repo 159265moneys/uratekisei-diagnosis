@@ -10,6 +10,7 @@ const sharp = require(process.env.SHARP_MODULE || 'sharp');
 const projectRoot = path.resolve(__dirname, '..');
 const outputDir = path.join(projectRoot, 'exports');
 const baseUrl = (process.env.BASE_URL || 'http://127.0.0.1:8788').replace(/\/$/, '');
+const requestedIds = process.env.EXPORT_ASSETS ? process.env.EXPORT_ASSETS.split(',') : null;
 
 async function main() {
   await fs.mkdir(outputDir, { recursive: true });
@@ -17,7 +18,7 @@ async function main() {
   try {
     browser = await chromium.launch(process.env.PLAYWRIGHT_EXECUTABLE_PATH
       ? { executablePath: process.env.PLAYWRIGHT_EXECUTABLE_PATH, headless: true }
-      : { channel: 'chrome', headless: true });
+      : { headless: true });
   } catch (chromeError) {
     try {
       browser = await chromium.launch({ headless: true });
@@ -34,7 +35,7 @@ async function main() {
     await page.goto(`${baseUrl}/ads/index.html?asset=feed-01`, { waitUntil: 'networkidle' });
     const assets = await page.evaluate(() => window.URA_AD_ASSETS);
     assert.equal(assets.filter(asset => asset.id !== 'og').length, 8, 'Expected eight Meta ad cards');
-    for (const asset of assets) {
+    for (const asset of assets.filter(asset => !requestedIds || requestedIds.includes(asset.id))) {
       await page.setViewportSize({ width: asset.width, height: asset.height });
       await page.goto(`${baseUrl}/ads/index.html?asset=${asset.id}`, { waitUntil: 'networkidle' });
       const ready = await page.evaluate(() => window.URA_AD_READY);
@@ -68,32 +69,25 @@ async function main() {
       process.stdout.write(`${filename}: ${metadata.width} × ${metadata.height}\n`);
     }
     assert.deepEqual(errors, [], 'Browser runtime errors');
+    if (!requestedIds || process.env.REFRESH_CONTACT === '1') {
+      const completeReport = assets.map(asset => ({ ...asset, file: `exports/${asset.id === 'og' ? 'og-image' : asset.id}.png` }));
+      const adAssets = completeReport.filter(asset => asset.id !== 'og');
+      const cacheBust = Date.now();
+      const cards = adAssets.map(asset => `<section><header><strong>${asset.title}</strong><small>${asset.width} × ${asset.height}</small></header><img src="${baseUrl}/${asset.file}?v=${cacheBust}" alt="${asset.title}"></section>`).join('');
+      await page.setViewportSize({ width: 1520, height: 1080 });
+      await page.setContent(`<!doctype html><html lang="ja"><head><meta charset="utf-8"><style>@font-face{font-family:JP;src:url('${baseUrl}/assets/fonts/NotoSansJP-Variable.woff2');font-weight:100 900}*{box-sizing:border-box}body{margin:0;background:#f3f3f3;color:#080808;font-family:JP,sans-serif;padding:36px 50px}h1{font-size:27px;margin:0 0 30px;padding-bottom:18px;border-bottom:3px solid #e60012;letter-spacing:-.045em}.grid{display:grid;grid-template-columns:repeat(4,340px);gap:32px 20px}.grid section{min-width:0}.grid header{height:48px;display:flex;flex-direction:column;justify-content:start;gap:3px}.grid strong{font-size:16px;line-height:1.25;letter-spacing:-.03em}.grid small{font:12px Arial,sans-serif;color:#666}.grid img{display:block;width:340px;height:auto;outline:1px solid #ddd}</style></head><body><h1>裏適性診断　広告案</h1><main class="grid">${cards}</main></body></html>`, { waitUntil: 'networkidle' });
+      await page.evaluate(async () => {
+        await document.fonts.ready;
+        await Promise.all(Array.from(document.images, image => image.decode()));
+      });
+      const contact = await page.screenshot({ fullPage: true, animations: 'disabled' });
+      await sharp(contact).removeAlpha().png({ compressionLevel: 9, adaptiveFiltering: true }).toFile(path.join(outputDir, 'contact-sheet.png'));
+      await fs.writeFile(path.join(outputDir, 'manifest.json'), JSON.stringify({ assets: completeReport, contactSheet: 'exports/contact-sheet.png' }, null, 2) + '\n');
+      process.stdout.write('contact-sheet.png: 1520 × 1080\n');
+    }
   } finally {
     await browser.close();
   }
-
-  const adAssets = report.filter(asset => asset.id !== 'og');
-  const layers = [];
-  const sheetWidth = 1520;
-  const sheetHeight = 1040;
-  const tileWidth = 340;
-  let labels = '';
-  for (let index = 0; index < adAssets.length; index++) {
-    const asset = adAssets[index];
-    const x = 50 + (index % 4) * 360;
-    const y = 112 + Math.floor(index / 4) * 460;
-    const tile = await sharp(path.join(projectRoot, asset.file)).resize({ width: tileWidth }).png().toBuffer();
-    layers.push({ input: tile, left: x, top: y });
-    labels += `<text x="${x}" y="${y - 14}" fill="#aaa7a1" font-size="15" font-family="Arial,sans-serif" font-weight="600" letter-spacing="1.4">${asset.id.toUpperCase()} · ${asset.width}×${asset.height}</text>`;
-  }
-  const overlay = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${sheetWidth}" height="${sheetHeight}"><text x="50" y="53" fill="#f1eee7" font-family="Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="2">URATEKISEI / CREATIVE FILES</text><rect x="50" y="70" width="1418" height="1" fill="#f1eee7" opacity=".2"/>${labels}</svg>`);
-  layers.push({ input: overlay, left: 0, top: 0 });
-  await sharp({ create: { width: sheetWidth, height: sheetHeight, channels: 3, background: '#111112' } })
-    .composite(layers)
-    .png({ compressionLevel: 9, adaptiveFiltering: true })
-    .toFile(path.join(outputDir, 'contact-sheet.png'));
-  await fs.writeFile(path.join(outputDir, 'manifest.json'), JSON.stringify({ assets: report, contactSheet: 'exports/contact-sheet.png' }, null, 2) + '\n');
-  process.stdout.write('contact-sheet.png: 1520 × 1040\n');
 }
 
 main().catch(error => {

@@ -1,0 +1,149 @@
+{
+  "url": "http://127.0.0.1:8788/",
+  "conditions": {
+    "cache": "cold",
+    "viewport": "390x844 @2x",
+    "downloadMbps": 1.6,
+    "latencyMs": 150,
+    "cpuSlowdown": 4,
+    "runs": 3
+  },
+  "median": {
+    "lcpMs": 1912,
+    "fcpMs": 936,
+    "cls": 0,
+    "resourceBytes": 305808,
+    "documentBytes": 6998,
+    "totalBytes": 312806,
+    "mainThreadBlockingMs": 0
+  },
+  "runs": [
+    {
+      "lcp": 1904,
+      "cls": 0,
+      "longTasks": [],
+      "documentBytes": 6998,
+      "totalBytes": 312806,
+      "fcp": 924,
+      "resources": [
+        {
+          "file": "style.css",
+          "bytes": 17545,
+          "transfer": 17845
+        },
+        {
+          "file": "NotoSansJP-Critical.woff2",
+          "bytes": 33440,
+          "transfer": 33740
+        },
+        {
+          "file": "config.js",
+          "bytes": 252,
+          "transfer": 552
+        },
+        {
+          "file": "app.js",
+          "bytes": 13494,
+          "transfer": 13794
+        },
+        {
+          "file": "data.js",
+          "bytes": 17161,
+          "transfer": 17461
+        },
+        {
+          "file": "hero-gekiga.avif",
+          "bytes": 223916,
+          "transfer": 224216
+        }
+      ],
+      "resourceBytes": 305808,
+      "mainThreadBlocking": 0
+    },
+    {
+      "lcp": 1912,
+      "cls": 0,
+      "longTasks": [],
+      "documentBytes": 6998,
+      "totalBytes": 312806,
+      "fcp": 936,
+      "resources": [
+        {
+          "file": "NotoSansJP-Critical.woff2",
+          "bytes": 33440,
+          "transfer": 33740
+        },
+        {
+          "file": "style.css",
+          "bytes": 17545,
+          "transfer": 17845
+        },
+        {
+          "file": "config.js",
+          "bytes": 252,
+          "transfer": 552
+        },
+        {
+          "file": "app.js",
+          "bytes": 13494,
+          "transfer": 13794
+        },
+        {
+          "file": "data.js",
+          "bytes": 17161,
+          "transfer": 17461
+        },
+        {
+          "file": "hero-gekiga.avif",
+          "bytes": 223916,
+          "transfer": 224216
+        }
+      ],
+      "resourceBytes": 305808,
+      "mainThreadBlocking": 0
+    },
+    {
+      "lcp": 1912,
+      "cls": 0,
+      "longTasks": [],
+      "documentBytes": 6998,
+      "totalBytes": 312806,
+      "fcp": 944,
+      "resources": [
+        {
+          "file": "NotoSansJP-Critical.woff2",
+          "bytes": 33440,
+          "transfer": 33740
+        },
+        {
+          "file": "config.js",
+          "bytes": 252,
+          "transfer": 552
+        },
+        {
+          "file": "style.css",
+          "bytes": 17545,
+          "transfer": 17845
+        },
+        {
+          "file": "data.js",
+          "bytes": 17161,
+          "transfer": 17461
+        },
+        {
+          "file": "app.js",
+          "bytes": 13494,
+          "transfer": 13794
+        },
+        {
+          "file": "hero-gekiga.avif",
+          "bytes": 223916,
+          "transfer": 224216
+        }
+      ],
+      "resourceBytes": 305808,
+      "mainThreadBlocking": 0
+    }
+  ],
+  "measuredAt": "2026-12-03T10:19:20.160Z"
+}

@@ -12,8 +12,11 @@
     "all 16 results fit 320/390/768/1440px",
     "invalid result code falls back to home",
     "reduced-motion flow completes",
-    "all 16 title/portrait pairs remain separate at 320/390/768/1440px"
+    "CTA fits 320x568/390x667/390x844/768x1024/1440x900",
+    "native hero AVIF error falls back to WebP",
+    "result sprite AVIF error falls back to WebP",
+    "independent motion review: 20 answers correspond to 20 bars and finish in 2.4s / 0.7s reduced motion"
   ],
   "errors": [],
-  "checkedAt": "2026-12-03T09:09:36.191Z"
+  "checkedAt": "2026-12-03T09:54:10.317Z"
 }

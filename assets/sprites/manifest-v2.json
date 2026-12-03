@@ -1,0 +1,291 @@
+{
+  "version": 2,
+  "style": "Japanese adult gekiga manga; black ink, white highlights, sparse red accessories",
+  "format": "rgba-png",
+  "width": 1254,
+  "height": 1254,
+  "columns": 2,
+  "rows": 2,
+  "cellWidth": 627,
+  "cellHeight": 627,
+  "cssBackgroundSize": "200% 200%",
+  "generation": "Built-in image_gen, transparent_background: true; fresh drawings, sheet 1 approved as style reference",
+  "webDelivery": {
+    "preferred": "avif",
+    "avifQuality": 60,
+    "avifChromaSubsampling": "4:4:4",
+    "fallback": "webp",
+    "webpQuality": 82,
+    "webpAlphaQuality": 100,
+    "initialSheets": [
+      0,
+      1
+    ],
+    "initialAvifBytes": 323394
+  },
+  "sheets": [
+    {
+      "sheet": 0,
+      "file": "agents-v2-0.png",
+      "webFile": "agents-v2-0.webp",
+      "avifFile": "agents-v2-0.avif",
+      "source": "../source/new-v2-agents-0-original.png",
+      "encodingComparisonBytes": {
+        "webp75": 232220,
+        "webp82": 279068,
+        "avif55": 131473,
+        "avif60": 160236
+      },
+      "characters": [
+        {
+          "id": 0,
+          "name": "ぺこぺこ無双",
+          "row": 0,
+          "column": 0,
+          "x": 0,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "0% 0%"
+        },
+        {
+          "id": 1,
+          "name": "不憫な忠犬",
+          "row": 0,
+          "column": 1,
+          "x": 627,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "100% 0%"
+        },
+        {
+          "id": 2,
+          "name": "おかん司令官",
+          "row": 1,
+          "column": 0,
+          "x": 0,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "0% 100%"
+        },
+        {
+          "id": 3,
+          "name": "にこにこ曲者",
+          "row": 1,
+          "column": 1,
+          "x": 627,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "100% 100%"
+        }
+      ]
+    },
+    {
+      "sheet": 1,
+      "file": "agents-v2-1.png",
+      "webFile": "agents-v2-1.webp",
+      "avifFile": "agents-v2-1.avif",
+      "source": "../source/new-v2-agents-1-final.png",
+      "encodingComparisonBytes": {
+        "webp75": 252800,
+        "webp82": 304268,
+        "avif55": 133659,
+        "avif60": 163158
+      },
+      "characters": [
+        {
+          "id": 4,
+          "name": "ローマの番長",
+          "row": 0,
+          "column": 0,
+          "x": 0,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "0% 0%"
+        },
+        {
+          "id": 5,
+          "name": "もちもち密偵",
+          "row": 0,
+          "column": 1,
+          "x": 627,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "100% 0%"
+        },
+        {
+          "id": 6,
+          "name": "びびりハッカー",
+          "row": 1,
+          "column": 0,
+          "x": 0,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "0% 100%"
+        },
+        {
+          "id": 7,
+          "name": "すまし顔のスパイ",
+          "row": 1,
+          "column": 1,
+          "x": 627,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "100% 100%"
+        }
+      ]
+    },
+    {
+      "sheet": 2,
+      "file": "agents-v2-2.png",
+      "webFile": "agents-v2-2.webp",
+      "avifFile": "agents-v2-2.avif",
+      "source": "../source/new-v2-agents-2-final.png",
+      "encodingComparisonBytes": {
+        "webp75": 217002,
+        "webp82": 262402,
+        "avif55": 117210,
+        "avif60": 143242
+      },
+      "characters": [
+        {
+          "id": 8,
+          "name": "三つ編み女帝",
+          "row": 0,
+          "column": 0,
+          "x": 0,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "0% 0%"
+        },
+        {
+          "id": 9,
+          "name": "恋する影武者",
+          "row": 0,
+          "column": 1,
+          "x": 627,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "100% 0%"
+        },
+        {
+          "id": 10,
+          "name": "前のめり隊長",
+          "row": 1,
+          "column": 0,
+          "x": 0,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "0% 100%"
+        },
+        {
+          "id": 11,
+          "name": "無言の仕事人",
+          "row": 1,
+          "column": 1,
+          "x": 627,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "100% 100%"
+        }
+      ]
+    },
+    {
+      "sheet": 3,
+      "file": "agents-v2-3.png",
+      "webFile": "agents-v2-3.webp",
+      "avifFile": "agents-v2-3.avif",
+      "source": "../source/new-v2-agents-3-original.png",
+      "encodingComparisonBytes": {
+        "webp75": 259670,
+        "webp82": 312242,
+        "avif55": 147368,
+        "avif60": 177342
+      },
+      "characters": [
+        {
+          "id": 12,
+          "name": "砂漠のビッグパパ",
+          "row": 0,
+          "column": 0,
+          "x": 0,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "0% 0%"
+        },
+        {
+          "id": 13,
+          "name": "純白のツンデレ",
+          "row": 0,
+          "column": 1,
+          "x": 627,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "100% 0%"
+        },
+        {
+          "id": 14,
+          "name": "影の番頭",
+          "row": 1,
+          "column": 0,
+          "x": 0,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "0% 100%"
+        },
+        {
+          "id": 15,
+          "name": "コワモテ世話役",
+          "row": 1,
+          "column": 1,
+          "x": 627,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "100% 100%"
+        }
+      ]
+    }
+  ],
+  "detailAssets": [
+    {
+      "id": "mochi-phone-detail",
+      "png": "mochi-phone-detail.png",
+      "webp": "mochi-phone-detail.webp",
+      "avif": "mochi-phone-detail.avif",
+      "width": 1254,
+      "height": 1254,
+      "webpBytes": 526110,
+      "avifBytes": 269467,
+      "hasAlpha": true
+    }
+  ],
+  "heroAsset": {
+    "png": "hero-gekiga.png",
+    "webp": "hero-gekiga.webp",
+    "avif": "hero-gekiga.avif",
+    "width": 1536,
+    "height": 1024,
+    "hasAlpha": true,
+    "webpQuality": 84,
+    "avifQuality": 63,
+    "webpBytes": 373432,
+    "avifBytes": 223916,
+    "source": "../source/new-v2-hero-gekiga-original.png",
+    "status": "composition candidate for owner review"
+  }
+}
