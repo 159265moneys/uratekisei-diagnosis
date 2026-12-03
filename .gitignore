@@ -5,3 +5,4 @@ test-results/
 assets/source/*.ttf
 *.log
 docs/references/
+docs/references-v3/

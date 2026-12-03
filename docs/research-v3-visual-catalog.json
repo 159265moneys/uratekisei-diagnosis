@@ -1,0 +1,866 @@
+{
+  "title": "VIVANT visual corpus for 裏適性診断 v3",
+  "inspected_on": "2026-12-03",
+  "distinct_artifact_count": 40,
+  "format_count": 8,
+  "format_counts": {
+    "poster_key_visual": 5,
+    "campaign_graphic": 7,
+    "character_profile_card": 5,
+    "character_portrait": 4,
+    "video_thumbnail": 7,
+    "web_banner": 5,
+    "social_announcement": 6,
+    "website_layout": 1
+  },
+  "selection_policy": "診断の感情・群像・文字密度・操作への誘いに関係する実物を意図的に選択。検索回数やDL数を成果数にしない。インターネット全体を網羅したという主張はしない。",
+  "dedup_policy": "同じKVのリサイズ・転載・フォーマット変更だけは1点。異なる人物・表情・構図は別artifactだが同じdesign_familyにまとめる。B01-B05は1テンプレの5人物、B06-B09は1系列の4人物であり9つの独立デザインシステムとは数えない。",
+  "observation_inference_rule": "observedは実画像で見たもの。quiz_transfer_inferenceは診断への設計上の推論であり制作側の意図や効果測定ではない。",
+  "source_limitations": [
+    "X/Instagram公式プロフィールはwebで直接閲覧できなかった。S系列は公開ミラーで公式ハンドル/投稿文を照合した後にpbs.twimg.comの実画像を取得して目視した。Instagram独自の投稿レイアウトは未検証・件数に含めない。",
+    "動画は公式埋め込み/公式YouTubeのサムネイルを確認した。動画本編のフレーム分析や動きの実測を行ったとは主張しない。",
+    "TBS現行サイトは案内BOTと遅延表示があり全体スクリーンショットに未描画が生じた。そうした画像は採用・件数対象にしない。レイアウト論は完全表示を確認した映画PCと直取得画像に基づく。",
+    "JAL公式キャンペーンを調査したが画像取得がHTML応答になるため視覚カタログには含めない。",
+    "公開日は公式/報道で照合できた分のみ記入。未知の日付をファイル名から断定しない。"
+  ],
+  "production_evidence": [
+    {
+      "url": "https://www.edp.jp/works/vivant/",
+      "observed_text_fact": "EDPが2023年VIVANTティザーのモーショングラフィックを担当と明記。Director 林賢五、Motion Graphic Director 伊良皆貴大、Production Manager 羽藤正敏。",
+      "inference": "速さや音楽とスチルの熱量は制作側の説明で裏付けられる。ただし本コーパスでは動画本編未観察なので具体的フレーム長・動きの設計は提案しない。"
+    }
+  ],
+  "excluded_duplicates_or_low_relevance": [
+    {
+      "id": "A02",
+      "reason": "A01と同じ砂漠KVの旧版/再掲載。別カウントしない。"
+    },
+    {
+      "id": "A10",
+      "reason": "W01を構成する群像の透過素材。別カウントしない。"
+    },
+    {
+      "id": "A11",
+      "reason": "S01と同じ映画本ポスターの報道転載。別カウントしない。"
+    },
+    {
+      "id": "D01-D06/A04/A06-A08",
+      "reason": "商品写真・販売案内の多くは今回の診断構図に優先度が低い。目視はしたが採用コーパスを水増ししない。"
+    },
+    {
+      "id": "G01",
+      "reason": "文字のみの公式番組カタログ画像。C01との差分が小さく除外。"
+    },
+    {
+      "id": "G02",
+      "reason": "通常の番組場面スチル。デザイン参照として採用しない。"
+    },
+    {
+      "id": "G03-G04",
+      "reason": "画像取得失敗/未目視。件数に含めない。"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "A01",
+      "title": "2026年 砂漠の群像KV",
+      "artifact_type": "poster_key_visual",
+      "source_page_url": "https://www.tbs.co.jp/VIVANT_tbs/",
+      "actual_visual_url": "https://www.tbs.co.jp/VIVANT_tbs/img/top/main.webp?1026",
+      "publication_date": null,
+      "date_basis": "公式newsの2026-06-15公開KVの更新版。10月変更を含む現行ファイルなので公開日は固定しない",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "desert_ensemble",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/A01.webp",
+      "observed": [
+        "巨大な赤題字の下に、身長・姿勢・視線の違う人物が横一列で連なる。",
+        "前景の砂、中央の人物、背後の大砂丘、空の四層。小さな赤クレジットと日付も置く。"
+      ],
+      "quiz_transfer_inference": "16タイプの存在を人物の層と視線で予感させる。全員同じ寸法のカードを並べる前に群像として見せる。"
+    },
+    {
+      "id": "A03",
+      "title": "2026年 通勤電車ティザー",
+      "artifact_type": "poster_key_visual",
+      "source_page_url": "https://www.tbs.co.jp/VIVANT_tbs/2023/news/",
+      "actual_visual_url": "https://www.tbs.co.jp/VIVANT_tbs/2023/news/img/poster202607.jpg",
+      "publication_date": null,
+      "date_basis": "画像上は2026.07。公式記事は2026年4月の告知区画",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "commuter_teaser",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/A03.jpg",
+      "observed": [
+        "混雑する電車の中央に一人だけ正面を向くスーツの人物。",
+        "周囲の通勤客は横顔・後頭部で、主役の視線と違う。赤題字・白い日付を下寄りに重ねる。"
+      ],
+      "quiz_transfer_inference": "最初から強者だけを見せず、ありふれた働く場面に一人だけ違和感を作る。裏の能力へつなぐ表の顔の参考。"
+    },
+    {
+      "id": "A05",
+      "title": "NewDays Twitter抽選キャンペーン告知",
+      "artifact_type": "campaign_graphic",
+      "source_page_url": "https://www.tbs.co.jp/VIVANT_tbs/2023/news/#news20230706",
+      "actual_visual_url": "https://www.tbs.co.jp/VIVANT_tbs/2023/news/img/ph20230706_2.jpg",
+      "publication_date": "2023-07-06",
+      "date_basis": "公式ニュースの日付",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "newdays_campaign",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/A05.jpg",
+      "observed": [
+        "黒地、細白枠、赤と白の見出し、小さな参加条件を一画面に収める。",
+        "右は白い大円に商品を置き、左の文字面と明確に分ける。上部には色帯と小さなロゴが並ぶ。"
+      ],
+      "quiz_transfer_inference": "説明を長文にせず、見出し・数値・アクション・結果を異なる面積で同居させる。白い円は画像の抜けとして使う。"
+    },
+    {
+      "id": "A09",
+      "title": "映画 IMAXポスター",
+      "artifact_type": "poster_key_visual",
+      "source_page_url": "https://vivant.toho-movie.jp/news.html",
+      "actual_visual_url": "https://vivant.toho-movie.jp/images/news/img261120a.jpg",
+      "publication_date": "2026-11-20",
+      "date_basis": "映画公式NEWSの日付",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "imax_landscape",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/A09.jpg",
+      "observed": [
+        "青空に巨大赤IMAX、下部に小さめの赤作品ロゴ。",
+        "岩山が大半を占め、人は下部の小さな点に近い。左右の岩の高低差が非対称。"
+      ],
+      "quiz_transfer_inference": "顔寄りの画像と対照になるスケールの引き。診断FVの主軸にせず、結果シェアの別案や背景の奥行きに転用。"
+    },
+    {
+      "id": "B01",
+      "title": "ドラマ人物紹介 乃木",
+      "artifact_type": "character_profile_card",
+      "source_page_url": "https://www.tbs.co.jp/VIVANT_tbs/chara/",
+      "actual_visual_url": "https://www.tbs.co.jp/VIVANT_tbs/chara/img/pc/nogi.webp",
+      "publication_date": null,
+      "date_basis": "公開日未確認。2026-12-03に実画像を確認",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "drama_red_profile",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/B01.webp",
+      "observed": [
+        "肩越しに振り返る人物。青い空・砂と黒スーツが左側に見える。役職は複数行。",
+        "左に人物、右に赤い斜め面。太い白の名前、小さな演者名、白い細罫線、役職。背面に大きな暗い英字が端で切れる。"
+      ],
+      "quiz_transfer_inference": "表の顔と裏タイプの肩書きを、同じカード内で短く階層化する。"
+    },
+    {
+      "id": "B02",
+      "title": "ドラマ人物紹介 野崎",
+      "artifact_type": "character_profile_card",
+      "source_page_url": "https://www.tbs.co.jp/VIVANT_tbs/chara/",
+      "actual_visual_url": "https://www.tbs.co.jp/VIVANT_tbs/chara/img/pc/nozaki.webp",
+      "publication_date": null,
+      "date_basis": "公開日未確認。2026-12-03に実画像を確認",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "drama_red_profile",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/B02.webp",
+      "observed": [
+        "首を下げた斜め顔。顔周辺は夕景の明暗が強い。",
+        "左に人物、右に赤い斜め面。太い白の名前、小さな演者名、白い細罫線、役職。背面に大きな暗い英字が端で切れる。"
+      ],
+      "quiz_transfer_inference": "同テンプレでも顔の角度と目線を変え、人物差を顔自体で作る。"
+    },
+    {
+      "id": "B03",
+      "title": "ドラマ人物紹介 ノコル",
+      "artifact_type": "character_profile_card",
+      "source_page_url": "https://www.tbs.co.jp/VIVANT_tbs/chara/",
+      "actual_visual_url": "https://www.tbs.co.jp/VIVANT_tbs/chara/img/pc/nokor.webp",
+      "publication_date": null,
+      "date_basis": "公開日未確認。2026-12-03に実画像を確認",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "drama_red_profile",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/B03.webp",
+      "observed": [
+        "斜め後ろからの人物。顔は左へ向き、暗い服と白い襟が大きく見える。役職は一行。",
+        "左に人物、右に赤い斜め面。太い白の名前、小さな演者名、白い細罫線、役職。背面に大きな暗い英字が端で切れる。"
+      ],
+      "quiz_transfer_inference": "肩書きが短くても不必要な説明を足さず、人物のシルエットで埋める。"
+    },
+    {
+      "id": "B04",
+      "title": "ドラマ人物紹介 柚木",
+      "artifact_type": "character_profile_card",
+      "source_page_url": "https://www.tbs.co.jp/VIVANT_tbs/chara/",
+      "actual_visual_url": "https://www.tbs.co.jp/VIVANT_tbs/chara/img/pc/yuzuki.webp",
+      "publication_date": null,
+      "date_basis": "公開日未確認。2026-12-03に実画像を確認",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "drama_red_profile",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/B04.webp",
+      "observed": [
+        "左上方向をうかがう女性。赤い頭布と淡い背景。",
+        "左に人物、右に赤い斜め面。太い白の名前、小さな演者名、白い細罫線、役職。背面に大きな暗い英字が端で切れる。"
+      ],
+      "quiz_transfer_inference": "攻撃的な顔だけにせず、警戒・観察の目線をタイプ差に入れる。"
+    },
+    {
+      "id": "B05",
+      "title": "ドラマ人物紹介 黒須",
+      "artifact_type": "character_profile_card",
+      "source_page_url": "https://www.tbs.co.jp/VIVANT_tbs/chara/",
+      "actual_visual_url": "https://www.tbs.co.jp/VIVANT_tbs/chara/img/pc/kurosu.webp",
+      "publication_date": null,
+      "date_basis": "公開日未確認。2026-12-03に実画像を確認",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "drama_red_profile",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/B05.webp",
+      "observed": [
+        "肩を引いた後ろ向きの姿勢と顔の振り返り。暗い上着。",
+        "左に人物、右に赤い斜め面。太い白の名前、小さな演者名、白い細罫線、役職。背面に大きな暗い英字が端で切れる。"
+      ],
+      "quiz_transfer_inference": "直立正面の繰り返しを避け、肩・胴・顔の向きでカードの変化を作る。"
+    },
+    {
+      "id": "B06",
+      "title": "映画個人ビジュアル 乃木",
+      "artifact_type": "character_portrait",
+      "source_page_url": "https://vivant.toho-movie.jp/#characters",
+      "actual_visual_url": "https://vivant.toho-movie.jp/images/character/profile/chara_img01.jpg",
+      "publication_date": null,
+      "date_basis": "公開日未確認。2026-12-03に実画像を確認",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "film_closeup_portrait",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/B06.jpg",
+      "observed": [
+        "白背景とモノクロ写真。肌の凹凸や陰影を残す。",
+        "髪上端・下顎がフレーム外。丸く開いた目と少し開いた口。頬の左右に明暗差。"
+      ],
+      "quiz_transfer_inference": "困惑・不安を眼と口で明確に描き、表側の自分に重ねてもらう。"
+    },
+    {
+      "id": "B07",
+      "title": "映画個人ビジュアル 柚木",
+      "artifact_type": "character_portrait",
+      "source_page_url": "https://vivant.toho-movie.jp/#characters",
+      "actual_visual_url": "https://vivant.toho-movie.jp/images/character/profile/chara_img03.jpg",
+      "publication_date": null,
+      "date_basis": "公開日未確認。2026-12-03に実画像を確認",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "film_closeup_portrait",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/B07.jpg",
+      "observed": [
+        "白背景とモノクロ写真。肌の凹凸や陰影を残す。",
+        "髪と顎を切り、顔を斜めに傾けつつ目はこちらを見る。唇は閉じる。"
+      ],
+      "quiz_transfer_inference": "同じ寄りでも姿勢と目線を変え、静かな観察型を作る。"
+    },
+    {
+      "id": "B08",
+      "title": "映画個人ビジュアル 黒須",
+      "artifact_type": "character_portrait",
+      "source_page_url": "https://vivant.toho-movie.jp/#characters",
+      "actual_visual_url": "https://vivant.toho-movie.jp/images/character/profile/chara_img05.jpg",
+      "publication_date": null,
+      "date_basis": "公開日未確認。2026-12-03に実画像を確認",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "film_closeup_portrait",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/B08.jpg",
+      "observed": [
+        "白背景とモノクロ写真。肌の凹凸や陰影を残す。",
+        "斜め顔から横目でこちらを見る。眼と眉の角度が厳しく、襟はほぼ見えない。"
+      ],
+      "quiz_transfer_inference": "能力側は目線を強く。全身の小さな表情よりも顔の面積を確保する。"
+    },
+    {
+      "id": "B09",
+      "title": "映画個人ビジュアル 東条",
+      "artifact_type": "character_portrait",
+      "source_page_url": "https://vivant.toho-movie.jp/#characters",
+      "actual_visual_url": "https://vivant.toho-movie.jp/images/character/profile/chara_img13.jpg",
+      "publication_date": null,
+      "date_basis": "公開日未確認。2026-12-03に実画像を確認",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "film_closeup_portrait",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/B09.jpg",
+      "observed": [
+        "白背景とモノクロ写真。肌の凹凸や陰影を残す。",
+        "額上端と肩を切った顔。顎を引き、目を上げ、口元に小さな笑み。"
+      ],
+      "quiz_transfer_inference": "狡猾さ・余裕などの別感情を加える。全員を同じ怒り顔にしない。"
+    },
+    {
+      "id": "C01",
+      "title": "2023 ティザー",
+      "artifact_type": "video_thumbnail",
+      "source_page_url": "https://www.edp.jp/works/vivant/",
+      "actual_visual_url": "https://img.youtube.com/vi/edeskzo7MUw/maxresdefault.jpg",
+      "publication_date": null,
+      "date_basis": "公開日未確認。公式サイトまたは制作会社の埋め込み先から取得",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "logo_teaser",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/C01.jpg",
+      "observed": [
+        "黒地のほぼ全幅を占める巨大な赤ロゴ。上に赤い明朝風の放送時期。",
+        "小さな局ロゴ以外は装飾が少ない。"
+      ],
+      "quiz_transfer_inference": "短い中間画面は、巨大語1個で画面を支配する。映画のような間は数秒の機能的演出に限る。"
+    },
+    {
+      "id": "C02",
+      "title": "2023 第3話 新ビジュアル予告",
+      "artifact_type": "video_thumbnail",
+      "source_page_url": "https://www.youtube.com/watch?v=MDMD37Q0jV8",
+      "actual_visual_url": "https://img.youtube.com/vi/MDMD37Q0jV8/maxresdefault.jpg",
+      "publication_date": "2023-07-26",
+      "date_basis": "YouTube公開日",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "episode_trailer",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/C02.jpg",
+      "observed": [
+        "赤い寺院を背にした主人公を下から捉える。",
+        "下部に黒いグラデーション、左の赤ロゴと右の白日付。"
+      ],
+      "quiz_transfer_inference": "顔・状況・短い期限の3情報で完結する広告案。顔の上にUIを散らさない。"
+    },
+    {
+      "id": "C03",
+      "title": "奪還作戦ダイジェスト",
+      "artifact_type": "video_thumbnail",
+      "source_page_url": "https://www.youtube.com/watch?v=AEDVeQmrmcc",
+      "actual_visual_url": "https://img.youtube.com/vi/AEDVeQmrmcc/maxresdefault.jpg",
+      "publication_date": "2026-10-19",
+      "date_basis": "YouTube公開日",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "recap_two_faces",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/C03.jpg",
+      "observed": [
+        "炎を背景に二人が至近距離で向き合う。",
+        "赤題字の直下に白字の短い題を赤枠帯で囲む。"
+      ],
+      "quiz_transfer_inference": "互いを見る人物で関係を表す。診断の二択なら視線の対立に置き換える。"
+    },
+    {
+      "id": "C04",
+      "title": "映画 TV SPOT",
+      "artifact_type": "video_thumbnail",
+      "source_page_url": "https://vivant.toho-movie.jp/",
+      "actual_visual_url": "https://img.youtube.com/vi/P3TYH5en0cw/maxresdefault.jpg",
+      "publication_date": null,
+      "date_basis": "公開日未確認。公式サイトまたは制作会社の埋め込み先から取得",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "film_trailer",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/C04.jpg",
+      "observed": [
+        "少し前に身を乗り出す笑顔の人物を右へ寄せる。",
+        "赤ロゴは人物の背後。上下に黒帯、下帯に白い公開日。"
+      ],
+      "quiz_transfer_inference": "前後レイヤーで人物が文字を遮る迫力。広告で表情が一秒で伝わる面積にする。"
+    },
+    {
+      "id": "C05",
+      "title": "映画 SPECIAL MOVIE",
+      "artifact_type": "video_thumbnail",
+      "source_page_url": "https://vivant.toho-movie.jp/",
+      "actual_visual_url": "https://img.youtube.com/vi/cYEH0XDhWDw/maxresdefault.jpg",
+      "publication_date": null,
+      "date_basis": "公開日未確認。公式サイトまたは制作会社の埋め込み先から取得",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "film_trailer",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/C05.jpg",
+      "observed": [
+        "戸惑う顔を中央左寄りに大きく配置。",
+        "赤ロゴを背後に、下の黒帯へ白い公開日。"
+      ],
+      "quiz_transfer_inference": "同一枠で笑顔と困惑を差し替え、感情の幅を作る。"
+    },
+    {
+      "id": "C06",
+      "title": "CoCo壱 コラボストーリー動画",
+      "artifact_type": "video_thumbnail",
+      "source_page_url": "https://www.ichibanya.co.jp/cp/2026vivant/",
+      "actual_visual_url": "https://img.youtube.com/vi/3d5fLxA6PMk/maxresdefault.jpg",
+      "publication_date": null,
+      "date_basis": "公開日未確認。公式サイトまたは制作会社の埋め込み先から取得",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "collab_video",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/C06.jpg",
+      "observed": [
+        "スーツの人物が物陰から口元に手を近づけ、横へ視線を送る。",
+        "大きなロゴを置かず、下端に一行の白い状況字幕。"
+      ],
+      "quiz_transfer_inference": "手と顔の関係で緊張を描く参考。単独の手だけの意味不明なコマにしない。"
+    },
+    {
+      "id": "C07",
+      "title": "CoCo壱 メニュー動画",
+      "artifact_type": "video_thumbnail",
+      "source_page_url": "https://www.ichibanya.co.jp/cp/2026vivant/",
+      "actual_visual_url": "https://img.youtube.com/vi/buROItH8CWw/maxresdefault.jpg",
+      "publication_date": null,
+      "date_basis": "公開日未確認。公式サイトまたは制作会社の埋め込み先から取得",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "collab_video",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/C07.jpg",
+      "observed": [
+        "黒地を斜めの赤布が横切る。料理は上方へ寄せる。",
+        "下部に黄と赤の大きな明朝文字。日付は小さな白ラベル。"
+      ],
+      "quiz_transfer_inference": "一つの斜線と主役画像で動線を作る。UIのラベルは短い白帯に集約する。"
+    },
+    {
+      "id": "E01",
+      "title": "ラストピース 劇場参加ポスター",
+      "artifact_type": "campaign_graphic",
+      "source_page_url": "https://vivant.toho-movie.jp/lastpiece/index.html",
+      "actual_visual_url": "https://vivant.toho-movie.jp/lastpiece/images/img_sample_poster.jpg",
+      "publication_date": null,
+      "date_basis": "公開日未確認。2026-12-03に実画像を確認",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "lastpiece_print",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/E01.jpg",
+      "observed": [
+        "白い縦長面に赤題字、赤い四角の未開示ピース。",
+        "下方に番号つき3ステップ、下端は大きめの赤黒の行動見出し。"
+      ],
+      "quiz_transfer_inference": "診断開始前は一部だけ見える結果や人物を置く。パズルの欠損そのものの模倣より、情報を段階で開く構造を使う。"
+    },
+    {
+      "id": "E02",
+      "title": "CoCo壱 店頭メニューポスター",
+      "artifact_type": "campaign_graphic",
+      "source_page_url": "https://www.ichibanya.co.jp/cp/2026vivant/",
+      "actual_visual_url": "https://www.ichibanya.co.jp/cp/2026vivant/assets/img/poster.webp",
+      "publication_date": null,
+      "date_basis": "公開日未確認。2026-12-03に実画像を確認",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "coco_print",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/E02.webp",
+      "observed": [
+        "黒い上半分に赤い題と赤筆帯。中央に大きい料理、下部に付録や小メニュー。",
+        "一枚の中で見出し・主画像・価格・特典・小注を大小差で重ねる。"
+      ],
+      "quiz_transfer_inference": "フィード広告には主役の顔、短い問い、タイプ例、CTAの4層を入れ、同じ大きさの箱にしない。"
+    },
+    {
+      "id": "E03",
+      "title": "CoCo壱 限定キャラクターカード一覧",
+      "artifact_type": "campaign_graphic",
+      "source_page_url": "https://www.ichibanya.co.jp/cp/2026vivant/",
+      "actual_visual_url": "https://www.ichibanya.co.jp/cp/2026vivant/assets/img/card_img.webp",
+      "publication_date": null,
+      "date_basis": "公開日未確認。2026-12-03に実画像を確認",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "coco_collectibles",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/E03.webp",
+      "observed": [
+        "色違いの人物カードを3段のずれた配列で置く。",
+        "カード内は縦の赤い名前帯、別色地、英字、短い下部説明。右上に白いシークレットカード。"
+      ],
+      "quiz_transfer_inference": "16タイプ予告で全容の豊富さを見せ、1枠の未知を残す。カード自体は正面で読める大きさを確保。"
+    },
+    {
+      "id": "E04",
+      "title": "日本生命 コラボKV",
+      "artifact_type": "campaign_graphic",
+      "source_page_url": "https://www.nissay.co.jp/enjoy/vivant/index.html",
+      "actual_visual_url": "https://www.nissay.co.jp/enjoy/vivant/img/ttl_kv.png",
+      "publication_date": null,
+      "date_basis": "公開日未確認。2026-12-03に実画像を確認",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "nissay_campaign",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/E04.png",
+      "observed": [
+        "黒地に赤い作品ロゴと白い企業名。",
+        "小さな×で接続し、下の赤い水平帯に黒い期間表記。"
+      ],
+      "quiz_transfer_inference": "2要素の関係を短い記号で示す。赤を装飾点ではなく横一杯の面として扱う。"
+    },
+    {
+      "id": "E05",
+      "title": "日本生命 デジタル特典告知",
+      "artifact_type": "campaign_graphic",
+      "source_page_url": "https://www.nissay.co.jp/enjoy/vivant/index.html",
+      "actual_visual_url": "https://www.nissay.co.jp/enjoy/vivant/img/img_add.jpg",
+      "publication_date": null,
+      "date_basis": "公開日未確認。2026-12-03に実画像を確認",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "nissay_campaign",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/E05.jpg",
+      "observed": [
+        "白地に赤黒の太い見出し、左に短い条件行、右にスマホ2台と背景画像。",
+        "赤い丸バッジ、細い区切り罫、大小の文字。"
+      ],
+      "quiz_transfer_inference": "結果の価値を実物見本で伝える。説明段落を増やさず、見本と短いラベルに置換。"
+    },
+    {
+      "id": "F01",
+      "title": "公式診断バナー",
+      "artifact_type": "web_banner",
+      "source_page_url": "https://www.tbs.co.jp/VIVANT_tbs/",
+      "actual_visual_url": "https://www.tbs.co.jp/VIVANT_tbs/img/top/bn_persona.png",
+      "publication_date": null,
+      "date_basis": "公開日未確認。2026-12-03に実画像を確認",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "quiz_banner",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/F01.png",
+      "observed": [
+        "黒青の背景。大きい赤作品名と白い明朝の診断。",
+        "下段に短い2行、右下に赤い長方形CTAと白矢印。"
+      ],
+      "quiz_transfer_inference": "主題・短い結果価値・始める操作を一つの帯へ収める。大英字の転載ではなく日本語題字で組む。"
+    },
+    {
+      "id": "F02",
+      "title": "画像ジェネレーターバナー",
+      "artifact_type": "web_banner",
+      "source_page_url": "https://www.tbs.co.jp/VIVANT_tbs/",
+      "actual_visual_url": "https://www.tbs.co.jp/VIVANT_tbs/img/top/bn_generator.png",
+      "publication_date": null,
+      "date_basis": "公開日未確認。2026-12-03に実画像を確認",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "generator_banner",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/F02.png",
+      "observed": [
+        "白い紙のような背景にピンと細線、赤黒の文字。",
+        "右端に小さなマスコットと赤い矢印。"
+      ],
+      "quiz_transfer_inference": "矢印を一箇所の操作に集中させる。紙の手触りは使えるがマスコットや公式ロゴは使わない。"
+    },
+    {
+      "id": "F03",
+      "title": "ドラム ORIGIN STORYバナー",
+      "artifact_type": "web_banner",
+      "source_page_url": "https://www.tbs.co.jp/VIVANT_tbs/",
+      "actual_visual_url": "https://www.tbs.co.jp/VIVANT_tbs/img/top/bn_drum.png",
+      "publication_date": null,
+      "date_basis": "公開日未確認。2026-12-03に実画像を確認",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "origin_banner",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/F03.png",
+      "observed": [
+        "人物の横顔の中に草原と小さな人物を重ねる二重露光。",
+        "白面上の赤明朝題、右端は斜めの黒配信社帯。"
+      ],
+      "quiz_transfer_inference": "顔の内部に別の場面を示し、表の自分と見えない能力の二層を一枚にする。"
+    },
+    {
+      "id": "F04",
+      "title": "チンギス ORIGIN STORYバナー",
+      "artifact_type": "web_banner",
+      "source_page_url": "https://www.tbs.co.jp/VIVANT_tbs/",
+      "actual_visual_url": "https://www.tbs.co.jp/VIVANT_tbs/img/top/bn_cinggis.png",
+      "publication_date": null,
+      "date_basis": "公開日未確認。2026-12-03に実画像を確認",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "origin_banner",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/F04.png",
+      "observed": [
+        "顔の大半が左端で切れる暗い横顔。顔内に小さな人物。",
+        "白地の中央に赤い題字、右端は黒の斜め帯。"
+      ],
+      "quiz_transfer_inference": "同じ形式でも明暗と顔向きでまったく違う感情を出す。"
+    },
+    {
+      "id": "F05",
+      "title": "IMMERSIVE MISSIONバナー",
+      "artifact_type": "web_banner",
+      "source_page_url": "https://www.tbs.co.jp/VIVANT_tbs/",
+      "actual_visual_url": "https://www.tbs.co.jp/VIVANT_tbs/img/top/bn_vim2.png",
+      "publication_date": null,
+      "date_basis": "公開日未確認。2026-12-03に実画像を確認",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "event_banner",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/F05.png",
+      "observed": [
+        "黒地。左に赤題と銀の副題、中央に赤い光の扉。",
+        "右に大きな白日付・場所、下に短い白コピー。"
+      ],
+      "quiz_transfer_inference": "まだ見えない扉をクリック行動の隠喩にできる。診断のCTAには一つの入口として絞る。"
+    },
+    {
+      "id": "S01",
+      "title": "映画 本ポスター（二つの顔）",
+      "artifact_type": "poster_key_visual",
+      "source_page_url": "https://www.sotwe.com/TBS_VIVANT",
+      "actual_visual_url": "https://pbs.twimg.com/media/HWzG78Rb0AA4zSa.jpg",
+      "publication_date": "2026-11-11",
+      "date_basis": "CINEMAS+ 2026-11-11報道で日付照合。画像は公式X CDN。",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_social_image_via_public_mirror",
+      "distinct_design_family": "film_double_face",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/S01.jpg",
+      "observed": [
+        "白背景に同一人物の対照的なモノクロ顔。上下を逆にし、頭が接するように大きく切る。",
+        "上の顔は笑い、下の顔は眉を寄せる。赤い題字、極小クレジット、大きい日付が顔の上を縦に連なる。"
+      ],
+      "quiz_transfer_inference": "同じ人物の表情差で表／裏を表す。別人二名を同じ位置に並べるだけでは弱い。顔の上下反転をそのまま複製せず、独自の分割に変える。"
+    },
+    {
+      "id": "S02",
+      "title": "全国4都市カウントダウン告知",
+      "artifact_type": "social_announcement",
+      "source_page_url": "https://www.sotwe.com/TBS_VIVANT",
+      "actual_visual_url": "https://pbs.twimg.com/media/HYQo_QyaEAAvz6X.jpg",
+      "publication_date": null,
+      "date_basis": "投稿日時はミラー相対表示のため固定しない。画像内の告知日・エピソード番号を観察。",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_social_image_via_public_mirror",
+      "distinct_design_family": "countdown_map",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/S02.jpg",
+      "observed": [
+        "黒地の青い方眼と日本地図。上に赤い巨大題字。",
+        "4つの人物マーカーから引出線を伸ばし、小さな会場名を矩形にまとめる。"
+      ],
+      "quiz_transfer_inference": "多い情報を線で関係づける例。質問画面には持ち込まず、結果の4分類関係を示す場合に限る。"
+    },
+    {
+      "id": "S03",
+      "title": "オープニングセレモニー生配信告知",
+      "artifact_type": "social_announcement",
+      "source_page_url": "https://www.sotwe.com/TBS_VIVANT",
+      "actual_visual_url": "https://pbs.twimg.com/media/HYiINyRa8AEpiVb.jpg",
+      "publication_date": null,
+      "date_basis": "投稿日時はミラー相対表示のため固定しない。画像内の告知日・エピソード番号を観察。",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_social_image_via_public_mirror",
+      "distinct_design_family": "ceremony_announcement",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/S03.jpg",
+      "observed": [
+        "黒地。左に赤題字、その下に白い明朝のイベント名。",
+        "右の細い列には赤四角の日付と、縦に詰めた小さな出演者名。"
+      ],
+      "quiz_transfer_inference": "面積が大きい主題列と細い情報列を作り、均等な2カラムを避ける。"
+    },
+    {
+      "id": "S04",
+      "title": "Pieces of ep2 縦SNSコラージュ",
+      "artifact_type": "social_announcement",
+      "source_page_url": "https://www.sotwe.com/TBS_VIVANT",
+      "actual_visual_url": "https://pbs.twimg.com/media/HYh-BLIbcAAFu_l.jpg",
+      "publication_date": null,
+      "date_basis": "投稿日時はミラー相対表示のため固定しない。画像内の告知日・エピソード番号を観察。",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_social_image_via_public_mirror",
+      "distinct_design_family": "pieces_social",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/S04.jpg",
+      "observed": [
+        "大きな人物写真が上半分。下半分はサイズ違いの場面を密に並べる。",
+        "全体にパズル線。下の中央付近を白い一片として欠損させる。赤題字は人物上。"
+      ],
+      "quiz_transfer_inference": "劇画FV/広告に大きい感情顔＋小さい仕事場面を組む。白い空きが意味を持つよう、全体の整合したパネルとして設計する。"
+    },
+    {
+      "id": "S05",
+      "title": "草原の柚木 新ビジュアル",
+      "artifact_type": "social_announcement",
+      "source_page_url": "https://www.sotwe.com/TBS_VIVANT",
+      "actual_visual_url": "https://pbs.twimg.com/media/HYgz2y1acAAgp_5.jpg",
+      "publication_date": null,
+      "date_basis": "投稿日時はミラー相対表示のため固定しない。画像内の告知日・エピソード番号を観察。",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_social_image_via_public_mirror",
+      "distinct_design_family": "film_landscape_tease",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/S05.jpg",
+      "observed": [
+        "広い淡色の岩と草地を背景に、一人が横を向いて立つ。",
+        "赤題字と白い公開日が上方、人物を説明する文章は画像内にない。"
+      ],
+      "quiz_transfer_inference": "表情のアップだけでなく、人物がどこを見るかを未解決の問いにする。淡い風景を主FVへ大量に入れる必要はない。"
+    },
+    {
+      "id": "S06",
+      "title": "物語徹底解説SP告知",
+      "artifact_type": "social_announcement",
+      "source_page_url": "https://www.sotwe.com/TBS_VIVANT",
+      "actual_visual_url": "https://pbs.twimg.com/media/HYgbX7ebIAAuF-V.jpg",
+      "publication_date": null,
+      "date_basis": "投稿日時はミラー相対表示のため固定しない。画像内の告知日・エピソード番号を観察。",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_social_image_via_public_mirror",
+      "distinct_design_family": "recap_ensemble_social",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/S06.jpg",
+      "observed": [
+        "白地に7人ほどのモノクロ上半身が連なり、中央の赤題字を人物に重ねる。",
+        "下端を横一杯の赤帯にし、白い1行で番組内容を載せる。"
+      ],
+      "quiz_transfer_inference": "16タイプ予告は全身の小粒化より、上半身の高密度な重なりにする。CTAや短い価値を下端の帯に統合。"
+    },
+    {
+      "id": "S07",
+      "title": "Pieces of ep3 縦SNSコラージュ",
+      "artifact_type": "social_announcement",
+      "source_page_url": "https://www.sotwe.com/TBS_VIVANT",
+      "actual_visual_url": "https://pbs.twimg.com/media/HYczpoOakAAsXL2.jpg",
+      "publication_date": null,
+      "date_basis": "投稿日時はミラー相対表示のため固定しない。画像内の告知日・エピソード番号を観察。",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_social_image_via_public_mirror",
+      "distinct_design_family": "pieces_social",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/S07.jpg",
+      "observed": [
+        "上部に暗いコンピュータ室、下部に大きい人物を配置。",
+        "周囲を小場面が囲み、左下に欠けた白いパズル。赤題字は中央の明るい帯。"
+      ],
+      "quiz_transfer_inference": "大小のコマを非対称に置いて一度に複数の可能性を示す。文字が読める明度の面を構図段階で用意する。"
+    },
+    {
+      "id": "W01",
+      "title": "映画公式サイト PCファーストビュー",
+      "artifact_type": "website_layout",
+      "source_page_url": "https://vivant.toho-movie.jp/",
+      "actual_visual_url": "https://vivant.toho-movie.jp/",
+      "publication_date": null,
+      "date_basis": "公開日未確認。2026-12-03に実画像を確認",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "film_homepage",
+      "visual_verified": true,
+      "inspection_method": "Playwright browser screenshot, opened with view_image",
+      "local_reference": "docs/references-v3/visual/film-viewport.png",
+      "observed": [
+        "白地、巨大赤題字、腰あたりまでのモノクロ群像が画面の横全幅を埋める。",
+        "中心の人物は背中合わせ、両端は切れる。題字は上、赤い小クレジットは人物上、赤公開日は下。",
+        "黒いナビゲーションの下に主画面、直後に3本の情報バナーが並ぶ。"
+      ],
+      "quiz_transfer_inference": "余白と密度の両立。タイトル一つ＋人物一枚で終わらず、群像・短い根拠情報・操作を同じ視野で成立させる。"
+    },
+    {
+      "id": "G05",
+      "title": "湖池屋 Xプレゼントキャンペーン",
+      "artifact_type": "campaign_graphic",
+      "source_page_url": "https://www.nissin.com/jp/company/news/13831/",
+      "actual_visual_url": "https://cdn.nissin.com/gr-documents/attachments/articles/67183/46b3b7607efe5b92/limited/20260727-5_2.png?1784632709=",
+      "publication_date": "2026-07-27",
+      "date_basis": "日清食品グループ公式リリースの日付",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_primary",
+      "distinct_design_family": "koikeya_campaign",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/G05.png",
+      "observed": [
+        "上部は黒に巨大赤題字と短い問い、下部は赤に巨大白の人数・当選の見出し。",
+        "商品は左下で文字帯をまたぐ。右下に白い細長い条件ラベルが2本。"
+      ],
+      "quiz_transfer_inference": "黒／赤の大きな面分割と、白い短ラベルで情報密度を上げる。短い数値を視覚のアクセントにする。"
+    },
+    {
+      "id": "G06",
+      "title": "2023年 5人のティザービジュアル",
+      "artifact_type": "poster_key_visual",
+      "source_page_url": "https://www.cinemacafe.net/article/2023/02/27/83739.html",
+      "actual_visual_url": "https://s.cinemacafe.net/imgs/p/HYddfX70X05nh6LzkP_ZwgIDWA8ODQwLCgkI/600504.jpg?zoom=spacing",
+      "publication_date": "2023-02-27",
+      "date_basis": "公式発表を掲載したCinemacafe記事の日付。画像内©TBS。",
+      "inspected_date": "2026-12-03",
+      "source_provenance": "official_release_image_reproduced_by_press",
+      "distinct_design_family": "drama2023_five_cast",
+      "visual_verified": true,
+      "inspection_method": "Downloaded reference image opened with view_image; contact sheet plus individual detail as needed",
+      "local_reference": "docs/references-v3/visual/G06.jpg",
+      "observed": [
+        "グレー地に巨大な赤い斜線/字形、5人の全身、手前を横切る巨大赤題字。",
+        "人物は横列だが立ち姿や手の位置が異なる。一人は赤い服。下側に太い赤の短い日本語を2行。"
+      ],
+      "quiz_transfer_inference": "主役画像と題字を別区画に離さず、重なりで強度を出す。文字に隠れても顔とポーズが残るよう設計。"
+    }
+  ]
+}

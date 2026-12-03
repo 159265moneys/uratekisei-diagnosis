@@ -9,32 +9,34 @@
     "runs": 3
   },
   "median": {
-    "lcpMs": 1912,
-    "fcpMs": 936,
+    "lcpMs": 1616,
+    "fcpMs": 1000,
     "cls": 0,
-    "resourceBytes": 305808,
-    "documentBytes": 6998,
-    "totalBytes": 312806,
+    "resourceBytes": 238912,
+    "documentBytes": 10018,
+    "totalBytes": 248930,
     "mainThreadBlockingMs": 0
   },
   "runs": [
     {
-      "lcp": 1904,
+      "lcp": 1672,
       "cls": 0,
-      "longTasks": [],
-      "documentBytes": 6998,
-      "totalBytes": 312806,
-      "fcp": 924,
+      "longTasks": [
+        80
+      ],
+      "documentBytes": 10018,
+      "totalBytes": 248930,
+      "fcp": 1044,
       "resources": [
         {
-          "file": "style.css",
-          "bytes": 17545,
-          "transfer": 17845
+          "file": "NotoSansJP-Critical.woff2",
+          "bytes": 46272,
+          "transfer": 46572
         },
         {
-          "file": "NotoSansJP-Critical.woff2",
-          "bytes": 33440,
-          "transfer": 33740
+          "file": "style.css",
+          "bytes": 28921,
+          "transfer": 29221
         },
         {
           "file": "config.js",
@@ -42,41 +44,103 @@
           "transfer": 552
         },
         {
-          "file": "app.js",
-          "bytes": 13494,
-          "transfer": 13794
+          "file": "details.js",
+          "bytes": 15385,
+          "transfer": 15685
         },
         {
           "file": "data.js",
-          "bytes": 17161,
-          "transfer": 17461
+          "bytes": 17137,
+          "transfer": 17437
         },
         {
-          "file": "hero-gekiga.avif",
-          "bytes": 223916,
-          "transfer": 224216
+          "file": "app.js",
+          "bytes": 18139,
+          "transfer": 18439
+        },
+        {
+          "file": "preview-v3-0.avif",
+          "bytes": 54928,
+          "transfer": 55228
+        },
+        {
+          "file": "preview-v3-1.avif",
+          "bytes": 57878,
+          "transfer": 58178
         }
       ],
-      "resourceBytes": 305808,
+      "resourceBytes": 238912,
+      "mainThreadBlocking": 30
+    },
+    {
+      "lcp": 1616,
+      "cls": 0,
+      "longTasks": [],
+      "documentBytes": 10018,
+      "totalBytes": 248930,
+      "fcp": 1000,
+      "resources": [
+        {
+          "file": "NotoSansJP-Critical.woff2",
+          "bytes": 46272,
+          "transfer": 46572
+        },
+        {
+          "file": "style.css",
+          "bytes": 28921,
+          "transfer": 29221
+        },
+        {
+          "file": "config.js",
+          "bytes": 252,
+          "transfer": 552
+        },
+        {
+          "file": "details.js",
+          "bytes": 15385,
+          "transfer": 15685
+        },
+        {
+          "file": "data.js",
+          "bytes": 17137,
+          "transfer": 17437
+        },
+        {
+          "file": "app.js",
+          "bytes": 18139,
+          "transfer": 18439
+        },
+        {
+          "file": "preview-v3-0.avif",
+          "bytes": 54928,
+          "transfer": 55228
+        },
+        {
+          "file": "preview-v3-1.avif",
+          "bytes": 57878,
+          "transfer": 58178
+        }
+      ],
+      "resourceBytes": 238912,
       "mainThreadBlocking": 0
     },
     {
-      "lcp": 1912,
+      "lcp": 1608,
       "cls": 0,
       "longTasks": [],
-      "documentBytes": 6998,
-      "totalBytes": 312806,
-      "fcp": 936,
+      "documentBytes": 10018,
+      "totalBytes": 248930,
+      "fcp": 1000,
       "resources": [
         {
-          "file": "NotoSansJP-Critical.woff2",
-          "bytes": 33440,
-          "transfer": 33740
+          "file": "style.css",
+          "bytes": 28921,
+          "transfer": 29221
         },
         {
-          "file": "style.css",
-          "bytes": 17545,
-          "transfer": 17845
+          "file": "NotoSansJP-Critical.woff2",
+          "bytes": 46272,
+          "transfer": 46572
         },
         {
           "file": "config.js",
@@ -84,66 +148,34 @@
           "transfer": 552
         },
         {
-          "file": "app.js",
-          "bytes": 13494,
-          "transfer": 13794
+          "file": "details.js",
+          "bytes": 15385,
+          "transfer": 15685
         },
         {
           "file": "data.js",
-          "bytes": 17161,
-          "transfer": 17461
-        },
-        {
-          "file": "hero-gekiga.avif",
-          "bytes": 223916,
-          "transfer": 224216
-        }
-      ],
-      "resourceBytes": 305808,
-      "mainThreadBlocking": 0
-    },
-    {
-      "lcp": 1912,
-      "cls": 0,
-      "longTasks": [],
-      "documentBytes": 6998,
-      "totalBytes": 312806,
-      "fcp": 944,
-      "resources": [
-        {
-          "file": "NotoSansJP-Critical.woff2",
-          "bytes": 33440,
-          "transfer": 33740
-        },
-        {
-          "file": "config.js",
-          "bytes": 252,
-          "transfer": 552
-        },
-        {
-          "file": "style.css",
-          "bytes": 17545,
-          "transfer": 17845
-        },
-        {
-          "file": "data.js",
-          "bytes": 17161,
-          "transfer": 17461
+          "bytes": 17137,
+          "transfer": 17437
         },
         {
           "file": "app.js",
-          "bytes": 13494,
-          "transfer": 13794
+          "bytes": 18139,
+          "transfer": 18439
         },
         {
-          "file": "hero-gekiga.avif",
-          "bytes": 223916,
-          "transfer": 224216
+          "file": "preview-v3-0.avif",
+          "bytes": 54928,
+          "transfer": 55228
+        },
+        {
+          "file": "preview-v3-1.avif",
+          "bytes": 57878,
+          "transfer": 58178
         }
       ],
-      "resourceBytes": 305808,
+      "resourceBytes": 238912,
       "mainThreadBlocking": 0
     }
   ],
-  "measuredAt": "2026-12-03T10:19:20.160Z"
+  "measuredAt": "2026-12-03T14:10:41.320Z"
 }

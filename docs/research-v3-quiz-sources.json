@@ -1,0 +1,385 @@
+{
+  "title": "Diagnosis question flow research v3",
+  "observed_at": "2026-12-03",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "method": "Chromium mobile viewport, touch enabled; iPhone UA additionally used for Jobgram, mgram, CareerIndex, LeadCareer. Fictional non-sensitive answers only.",
+  "sources": [
+    {
+      "id": "16personalities",
+      "name": "16Personalities 日本語",
+      "url": "https://www.16personalities.com/ja/性格診断テスト",
+      "pattern": "page_batches",
+      "questions_per_page": 6,
+      "total_questions": 60,
+      "choices": 7,
+      "shape": "circles",
+      "scroll_before": 0,
+      "scroll_after": 266,
+      "previous_retained": true,
+      "advance": "answer scrolls; six answers then next page",
+      "edit_tested": false,
+      "keyboard": {
+        "tested": true,
+        "arrow_right": "same radio group; scrollY stays 171",
+        "tab": "next radio group; scrollY 171 to 172"
+      },
+      "resume_tested": false,
+      "finish_tested": false,
+      "dimensions_css_px": [
+        46,
+        38,
+        32,
+        26,
+        32,
+        38,
+        46
+      ],
+      "screenshots": [
+        "docs/references-v3/quiz/16personalities-01-question1.png",
+        "docs/references-v3/quiz/16personalities-02-answer1.png",
+        "docs/references-v3/quiz/16personalities-03-batch-complete.png",
+        "docs/references-v3/quiz/16personalities-04-next-batch.png",
+        "docs/references-v3/quiz/16personalities-05-keyboard.png"
+      ],
+      "observed_at": "2026-12-03",
+      "verification": "public page opened and pointer answer performed"
+    },
+    {
+      "id": "jobgram",
+      "name": "Jobgram",
+      "url": "https://jobgram.jp/form?jobgram_trial=true",
+      "pattern": "long_stack_in_page_batches",
+      "questions_per_page": 29,
+      "total_questions": 85,
+      "page_label": "1 / 4",
+      "choices": 7,
+      "shape": "circles",
+      "scroll_before": 0,
+      "scroll_after": 267,
+      "previous_retained": true,
+      "advance": "answer scrolls; existing questions retained",
+      "edit_tested": true,
+      "edit_scroll": {
+        "before": 267,
+        "after": 534,
+        "checked_count": 1
+      },
+      "keyboard": {
+        "tested": false
+      },
+      "resume_tested": false,
+      "finish_tested": false,
+      "dimensions_css_px": [
+        40,
+        36,
+        32,
+        28,
+        32,
+        36,
+        40
+      ],
+      "screenshots": [
+        "docs/references-v3/quiz/jobgram-mobile-01-question1.png",
+        "docs/references-v3/quiz/jobgram-mobile-02-answer1.png",
+        "docs/references-v3/quiz/jobgram-mobile-03-edit1.png"
+      ],
+      "notes": [
+        "iPhone UA captured; desktop UA variant excluded from evidence"
+      ],
+      "observed_at": "2026-12-03",
+      "verification": "public page opened and pointer answer performed"
+    },
+    {
+      "id": "motetype",
+      "name": "モテタイプ診断16",
+      "url": "https://lovetype16.jp/motetype16/quiz",
+      "pattern": "all_questions_stacked",
+      "questions_per_page": 8,
+      "total_questions": 8,
+      "choices": 6,
+      "shape": "crown_icons",
+      "scroll_before": 0,
+      "scroll_after": 636,
+      "previous_retained": true,
+      "advance": "answer scrolls; all questions exist before first answer",
+      "edit_tested": true,
+      "edit_scroll": {
+        "before": 636,
+        "after": 636,
+        "remaining": 7
+      },
+      "keyboard": {
+        "tested": false,
+        "observed_finish_dom": "IMG in DIV; no role or tabindex"
+      },
+      "resume_tested": false,
+      "finish_tested": true,
+      "finish_scope": "All eight answered; final completion control observed, not submitted",
+      "dimensions_css_px": [
+        52,
+        48,
+        40,
+        40,
+        48,
+        52
+      ],
+      "screenshots": [
+        "docs/references-v3/quiz/motetype-01-initial.png",
+        "docs/references-v3/quiz/motetype-02-answer1.png",
+        "docs/references-v3/quiz/motetype-03-edit1.png",
+        "docs/references-v3/quiz/motetype-04-completed.png",
+        "docs/references-v3/quiz/motetype-05-final-control.png"
+      ],
+      "observed_at": "2026-12-03",
+      "verification": "public page opened and pointer answer performed"
+    },
+    {
+      "id": "lovetype",
+      "name": "ラブタイプ診断",
+      "url": "https://lovetype16.jp/quiz?mode=type16",
+      "pattern": "page_batches",
+      "questions_per_page": 6,
+      "total_questions": null,
+      "choices": 6,
+      "shape": "heart_icons",
+      "scroll_before": 0,
+      "scroll_after": 274,
+      "previous_retained": true,
+      "advance": "answer scrolls; next button after six questions",
+      "edit_tested": false,
+      "keyboard": {
+        "tested": false
+      },
+      "resume_tested": false,
+      "finish_tested": false,
+      "dimensions_css_px": [
+        64,
+        56,
+        40,
+        40,
+        56,
+        64
+      ],
+      "screenshots": [
+        "docs/references-v3/quiz/lovetype-01-initial.png",
+        "docs/references-v3/quiz/lovetype-02-answer1.png"
+      ],
+      "notes": [
+        "Hydrated stable remaining count 14 to 13; total not treated as established because homepage and initial/hydrated text differed"
+      ],
+      "observed_at": "2026-12-03",
+      "verification": "public page opened and pointer answer performed"
+    },
+    {
+      "id": "mgram",
+      "name": "mgram",
+      "url": "https://mgram.me/ja",
+      "pattern": "page_batches",
+      "questions_per_page": 5,
+      "total_questions": null,
+      "choices": 5,
+      "shape": "circles",
+      "scroll_before": 664,
+      "scroll_after": 903,
+      "previous_retained": true,
+      "advance": "answer scrolls; next after five questions",
+      "edit_tested": true,
+      "edit_scroll": {
+        "before": 903,
+        "after": 903,
+        "checked_count": 1
+      },
+      "keyboard": {
+        "tested": false
+      },
+      "resume_tested": true,
+      "resume_observation": "Reload initial page after one answer: checked count 1 to 0; 25 radios loaded",
+      "finish_tested": false,
+      "dimensions_css_px": [
+        58,
+        58,
+        58,
+        58,
+        58
+      ],
+      "screenshots": [
+        "docs/references-v3/quiz/mgram-01-question1.png",
+        "docs/references-v3/quiz/mgram-02-answer1.png",
+        "docs/references-v3/quiz/mgram-03-edit1.png",
+        "docs/references-v3/quiz/mgram-04-reload.png"
+      ],
+      "observed_at": "2026-12-03",
+      "verification": "public page opened and pointer answer performed"
+    },
+    {
+      "id": "careerindex",
+      "name": "キャリアインデックス 適職診断",
+      "url": "https://careerindex.jp/aptitude_assessment/step1?efo_footer_inactive_entry=res_tekishoku&from_res_tekishoku_lp=1",
+      "pattern": "long_stack_in_steps",
+      "questions_per_page": 30,
+      "total_questions": null,
+      "choices": 5,
+      "shape": "circles",
+      "scroll_before": 1,
+      "scroll_after": 1,
+      "previous_retained": true,
+      "advance": "manual scroll; next step control at bottom",
+      "edit_tested": true,
+      "edit_scroll": {
+        "before": 1,
+        "after": 1,
+        "checked_count": 1
+      },
+      "keyboard": {
+        "tested": false
+      },
+      "resume_tested": false,
+      "finish_tested": false,
+      "dimensions_css_px": [
+        48,
+        43,
+        38,
+        43,
+        48
+      ],
+      "screenshots": [
+        "docs/references-v3/quiz/careerindex-01-question1.png",
+        "docs/references-v3/quiz/careerindex-02-answer1.png",
+        "docs/references-v3/quiz/careerindex-03-edit1.png"
+      ],
+      "observed_at": "2026-12-03",
+      "verification": "public page opened and pointer answer performed"
+    },
+    {
+      "id": "16test",
+      "name": "16TEST",
+      "url": "https://16test.uranaino.net/test",
+      "pattern": "page_batches",
+      "questions_per_page": 5,
+      "total_questions": null,
+      "page_label": "1/5",
+      "choices": 5,
+      "shape": "circles",
+      "scroll_before": 0,
+      "scroll_after": 0,
+      "previous_retained": true,
+      "advance": "select circle; manual scroll; next batch button",
+      "edit_tested": false,
+      "keyboard": {
+        "tested": false
+      },
+      "resume_tested": false,
+      "finish_tested": false,
+      "screenshots": [
+        "docs/references-v3/quiz/16test-01-question1.png",
+        "docs/references-v3/quiz/16test-04-answer1.png"
+      ],
+      "notes": [
+        "Clicking text label did not change selected class; clicking circle changed select-g to selectedBtn-g"
+      ],
+      "observed_at": "2026-12-03",
+      "verification": "public page opened and pointer answer performed"
+    },
+    {
+      "id": "moshitabe",
+      "name": "VOCE もし食べ診断",
+      "url": "https://sp.i-voce.jp/special/moshi-tabe/digram/",
+      "pattern": "one_at_a_time",
+      "questions_per_page": 1,
+      "total_questions": 20,
+      "choices": 3,
+      "shape": "text_buttons",
+      "scroll_before": 0,
+      "scroll_after": 0,
+      "previous_retained": false,
+      "advance": "answer replaces Q1 with Q2; remaining 20 to 19",
+      "edit_tested": false,
+      "keyboard": {
+        "tested": false
+      },
+      "resume_tested": false,
+      "finish_tested": false,
+      "screenshots": [
+        "docs/references-v3/quiz/moshitabe-01-question1.png",
+        "docs/references-v3/quiz/moshitabe-02-answer1.png"
+      ],
+      "observed_at": "2026-12-03",
+      "verification": "public page opened and pointer answer performed"
+    },
+    {
+      "id": "tokyorevengers",
+      "name": "東京リベンジャーズ 相棒診断",
+      "url": "https://tokyo-revengers-anime.com/app/shindan/",
+      "pattern": "one_at_a_time",
+      "questions_per_page": 1,
+      "total_questions": 5,
+      "choices": 2,
+      "shape": "text_buttons_with_graphic_frame",
+      "scroll_before": 0,
+      "scroll_after": 0,
+      "previous_retained": false,
+      "advance": "answer replaces Q1 with Q2",
+      "edit_tested": true,
+      "edit_observation": "previous selection control returns from Q2 to Q1",
+      "keyboard": {
+        "tested": false
+      },
+      "resume_tested": false,
+      "finish_tested": false,
+      "screenshots": [
+        "docs/references-v3/quiz/tokyorevengers-01-question1.png",
+        "docs/references-v3/quiz/tokyorevengers-02-answer1.png",
+        "docs/references-v3/quiz/tokyorevengers-03-back.png"
+      ],
+      "observed_at": "2026-12-03",
+      "verification": "public page opened and pointer answer performed"
+    },
+    {
+      "id": "leadcareer",
+      "name": "リードキャリア",
+      "url": "https://shindan.lead-career.com/",
+      "pattern": "one_at_a_time",
+      "questions_per_page": 1,
+      "total_questions": 24,
+      "choices": 5,
+      "shape": "text_buttons",
+      "previous_retained": false,
+      "advance": "answer replaces Q1 with Q2; back control appears",
+      "edit_tested": false,
+      "keyboard": {
+        "tested": false
+      },
+      "resume_tested": false,
+      "finish_tested": false,
+      "screenshots": [
+        "docs/references-v3/quiz/leadcareer-01-start.png",
+        "docs/references-v3/quiz/leadcareer-02-answer1.png"
+      ],
+      "notes": [
+        "No birthdate, name, email, phone, or other personal data entered"
+      ],
+      "observed_at": "2026-12-03",
+      "verification": "public page opened and pointer answer performed"
+    }
+  ],
+  "not_observed": {
+    "exact_progressive_append": "No exact one-new-question-on-answer implementation verified among these 10. User-requested adaptation, not claimed market finding.",
+    "chat": "No qualifying public diagnostic chat flow verified."
+  },
+  "excluded": [
+    {
+      "name": "DYM旧診断URL",
+      "url": "https://talk.dshu.jp/shindan_2/",
+      "redirect": "https://talk.dshu.jp/6860/",
+      "reason": "Application landing page and step form; not counted as diagnostic question flow; no form entered."
+    }
+  ],
+  "restrictions": [
+    "No conversion or completion rates claimed",
+    "No login, email, account creation or purchases",
+    "Screenshots are reference evidence, not licensed production assets"
+  ]
+}

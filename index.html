@@ -2,51 +2,47 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="20問でわかる、あなたの仕事の裏タイプ。全16タイプの裏適性診断。">
-  <meta property="og:title" content="裏適性診断｜履歴書は、表の顔。">
-  <meta property="og:description" content="20の質問。16の裏タイプ。あなたは何者？">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="仕事中のあなた、じつは何者？20問でわかる全16タイプの裏適性診断。仕事のクセ、隠れた強み、向いている仕事まで。">
+  <meta property="og:title" content="裏適性診断｜仕事中のあなた、じつは何者？">
+  <meta property="og:description" content="もちもち密偵？不憫な忠犬？あなたの仕事の裏タイプと適職を診断。">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://159265moneys.github.io/uratekisei-diagnosis/exports/og-image.png">
+  <meta property="og:image" content="https://159265moneys.github.io/uratekisei-diagnosis/exports/og-image.png?v=3">
   <meta name="twitter:card" content="summary_large_image">
-  <title>裏適性診断｜履歴書は、表の顔。</title>
+  <title>裏適性診断｜仕事中のあなた、じつは何者？</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/NotoSansJP-Critical.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=2">
-  <script defer src="config.js?v=2"></script>
-  <script defer src="data.js?v=2"></script>
-  <script defer src="app.js?v=2"></script>
+  <link rel="preload" href="assets/fonts/NotoSansJP-Critical.woff2?v=3" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=3">
+  <script defer src="config.js?v=3"></script>
+  <script defer src="data.js?v=3"></script>
+  <script defer src="details.js?v=3"></script>
+  <script defer src="app.js?v=3"></script>
 </head>
 <body data-view="home">
   <a class="skip-link" href="#main">メインへ</a>
   <header class="site-header">
-    <a class="brand" href="./" aria-label="裏適性診断 トップ">裏適性診断</a>
-    <button class="icon-button header-home" id="home-button" aria-label="診断を終了してトップへ" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    <a class="brand" href="./" aria-label="裏適性診断 トップ"><span class="brand-ura">裏適性</span><span class="brand-small">診断</span></a>
+    <span class="header-home-label">全16タイプの適職診断</span>
+    <button class="icon-button" id="home-button" aria-label="診断を終了してトップへ" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
   </header>
   <main id="main">
     <section class="screen hero" id="home-screen" aria-labelledby="hero-title">
-      <div class="hero-copy"><p class="hero-kicker">履歴書は、表の顔。</p><h1 id="hero-title" aria-label="裏適性診断"><span class="title-main" aria-hidden="true">裏適性</span><span class="title-aside" aria-hidden="true">診<br>断</span></h1></div>
-      <div class="hero-art" aria-hidden="true">
-        <picture class="hero-ensemble"><source srcset="assets/sprites/hero-gekiga.avif" type="image/avif"><img id="hero-image" src="assets/sprites/hero-gekiga.webp" width="1536" height="1024" alt="" fetchpriority="high" decoding="async"></picture>
+      <div class="hero-copy"><p class="hero-eyebrow">仕事のクセに、本性が出る。</p><h1 id="hero-title"><span>仕事中のあなた、</span><em>じつは何者？</em></h1><p class="hero-benefit">隠れた強みも、向いている仕事も。</p></div>
+      <div class="hero-types-label"><span>あなたは、どのタイプ？</span><span><b>16</b> TYPES</span></div>
+      <div class="hero-cases" aria-label="診断結果の一例">
+        <article class="case-card case-polite"><div class="case-art portrait sprite-0 cell-0" role="img" aria-label="ぺこぺこ無双"></div><div class="case-copy"><h2>ぺこぺこ<br>無双</h2><p>腰は低い。<br>実力は高い。</p></div></article>
+        <article class="case-card case-roman"><div class="case-art portrait sprite-1 cell-0" role="img" aria-label="ローマの番長"></div><div class="case-copy"><h2>ローマの<br>番長</h2><p>圧は強い。<br>情にも厚い。</p></div></article>
+        <article class="case-card case-mochi"><div class="case-art portrait sprite-1 cell-1" role="img" aria-label="もちもち密偵"></div><div class="case-copy"><h2>もちもち<br>密偵</h2><p>頼む前に、<br>もう完了。</p></div></article>
+        <article class="case-card case-loyal"><div class="case-art portrait sprite-0 cell-1" role="img" aria-label="不憫な忠犬"></div><div class="case-copy"><h2>不憫な<br>忠犬</h2><p>能力は一軍。<br>扱いは雑。</p></div></article>
       </div>
-      <div class="hero-action"><p class="hero-meta"><span>全<b>20</b>問</span><span><b>16</b>タイプ</span></p><button class="button button-ink start-button" id="start-button">診断をはじめる</button><p class="hero-footnote">無料・登録不要</p></div>
-      <p class="hero-bottom">自己理解のためのエンタメ診断</p>
+      <div class="hero-action"><div class="hero-return"><span>全20問</span><span>裏タイプ</span><span>性格・強み</span><span>適職</span></div><button class="button button-red" id="start-button">自分の裏タイプを診断</button></div>
     </section>
 
-    <section class="screen quiz" id="quiz-screen" aria-labelledby="question-text" hidden>
-      <div class="quiz-topline"><span class="section-label">回答</span><span class="question-count"><b id="answered-count">0</b><span>/ 20</span></span></div>
-      <div class="progress-track" role="progressbar" aria-label="回答の進捗" aria-valuemin="0" aria-valuemax="20" aria-valuenow="0" id="quiz-progress"><span id="progress-fill"></span></div>
-      <div class="question-area" id="question-area">
-        <span class="question-number sr-only" id="question-number">第01問</span>
-        <h1 id="question-text" tabindex="-1"></h1>
-        <fieldset class="answer-field" id="answer-field"><legend class="sr-only">この文章はあなたに当てはまりますか</legend>
-          <div class="scale-captions" aria-hidden="true"><span>そう思う</span><span>そう思わない</span></div>
-          <div class="answer-scale" id="answer-scale"></div>
-          <div class="scale-under" aria-hidden="true">どちらでもない</div>
-        </fieldset>
-      </div>
-      <div class="quiz-controls"><button class="text-button" id="back-button">ひとつ戻る</button><span class="quiz-hint" id="quiz-hint"></span><button class="button button-ink" id="next-button" hidden>次へ</button><button class="button button-red finish-button" id="finish-button" hidden>診断完了</button></div>
+    <section class="screen quiz" id="quiz-screen" aria-label="20問の裏適性診断" hidden>
+      <div class="quiz-progress-panel"><div class="quiz-topline"><span>あなたの正体を、照合中。</span><span class="question-count"><b id="answered-count">0</b><span>/ 20</span></span></div><div class="progress-track" role="progressbar" aria-label="回答の進捗" aria-valuemin="0" aria-valuemax="20" aria-valuenow="0" id="quiz-progress"><span id="progress-fill"></span></div><div id="progress-ticks" class="progress-ticks" aria-hidden="true"></div></div>
+      <div id="question-list" class="question-list"></div>
+      <div class="quiz-finish" id="quiz-finish" hidden><p>20問、回答完了。</p><button class="button button-red" id="finish-button">診断結果を見る</button></div>
     </section>
 
     <section class="screen analysis" id="analysis-screen" aria-labelledby="analysis-title" hidden>
@@ -57,15 +53,17 @@
     </section>
 
     <section class="screen result" id="result-screen" aria-labelledby="result-name" hidden>
-      <div class="result-head"><p>あなたは</p><h1 id="result-name" tabindex="-1"></h1></div>
-      <div class="result-visual"><div id="result-portrait" class="portrait" role="img"></div></div>
-      <div class="locked-report">
-        <div class="report-tabs" aria-hidden="true"><span>詳細</span><span>適職</span><span>適性年収</span><span>求人</span></div>
-        <div class="locked-content" id="locked-content" inert aria-hidden="true"></div>
-        <div class="report-lock"><span class="lock-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg></span><p>向いている仕事は？</p><button class="button button-line" id="line-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10.5c0-4.1-4-7.5-9-7.5s-9 3.4-9 7.5S7 18 12 18h.5l-.6 3 4.7-3.9c2.7-1.3 4.4-3.7 4.4-6.6Z"/></svg>LINEで全部見る</button><span class="report-small">年収・求人はサンプル</span></div>
+      <div class="result-poster" id="result-poster"><div class="poster-background" aria-hidden="true"></div><div id="poster-overprint" class="poster-overprint" aria-hidden="true"></div><div class="poster-lines" aria-hidden="true"></div><p class="result-intro">あなたの正体は</p><div id="result-portrait" class="portrait" role="img"></div><div class="result-name-block"><span class="result-faction" id="result-faction"></span><h1 id="result-name" tabindex="-1"></h1><p id="result-tagline"></p></div><div class="poster-quote" id="result-quote"></div></div>
+      <div class="result-body">
+        <section class="reading-section result-opening"><div class="section-heading"><span>人物像</span><h2 id="result-headline"></h2></div><p id="result-description" class="reading-copy"></p></section>
+        <section class="reading-section"><div class="section-heading"><span>隠れた武器</span><h2>あなたが自然にやっていること。</h2></div><div id="result-weapons" class="weapons"></div></section>
+        <section class="scene-section"><span class="scene-label">職場で、こんなことない？</span><h2 id="result-scene-title"></h2><p id="result-scene"></p><div class="scene-insight"><span>明日からの一手</span><p id="result-blindspot"></p></div></section>
+        <section class="reading-section career-section"><div class="section-heading"><span>向いている仕事</span><h2>その強み、仕事にするなら。</h2></div><article class="career-open"><div class="career-stamp">適職候補</div><h3 id="result-career"></h3><p id="result-career-reason"></p><div class="career-tags" id="result-career-tags"></div></article><div id="career-locked" class="career-locked" aria-label="ほかの適職候補"></div></section>
+        <section class="line-section"><p class="line-hook" id="result-line-hook"></p><h2>もっと合う仕事、<br>見つけませんか。</h2><button class="button button-line line-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10.5c0-4.1-4-7.5-9-7.5s-9 3.4-9 7.5S7 18 12 18h.5l-.6 3 4.7-3.9c2.7-1.3 4.4-3.7 4.4-6.6Z"/></svg>適職の続きをLINEで見る</button></section>
+        <section class="reading-section report-preview"><div class="section-heading"><span>この先でわかること</span><h2>あなたが評価される職場。</h2></div><div class="report-grid"><article class="report-teaser"><h3>合う職場・合わない職場</h3><p id="environment-preview"></p><dl class="preview-fields"><div><dt>評価のされ方</dt><dd aria-hidden="true"></dd></div><div><dt>任される範囲</dt><dd aria-hidden="true"></dd></div><div><dt>連携のしかた</dt><dd aria-hidden="true"></dd></div></dl></article><article class="report-teaser"><h3>経験・条件から見る年収</h3><p>これまでの経験 × 勤務地 × 働き方</p><div class="salary-preview" aria-hidden="true"><span></span><i>万円</i></div><div class="masked-lines" aria-hidden="true"><i></i><i></i></div></article><article class="report-teaser report-jobs"><h3>強みを活かせる求人</h3><div class="job-field-labels"><span>仕事内容</span><span>年収帯</span><span>働き方</span><span>勤務地</span></div><div class="job-skeleton" aria-hidden="true"><i></i><div><b></b><span></span><span></span></div></div><div class="job-skeleton" aria-hidden="true"><i></i><div><b></b><span></span><span></span></div></div></article></div></section>
+        <div class="result-final-cta"><button class="button button-line line-button">適職・年収・求人をLINEで見る</button></div>
+        <div class="result-actions"><button class="text-button" id="share-button">結果をシェア</button><span></span><button class="text-button" id="retry-button">もう一度診断</button></div>
       </div>
-      <div class="result-actions"><button class="text-button" id="share-button">結果をシェア</button><span></span><button class="text-button" id="retry-button">もう一度診断</button></div>
-      <p class="result-note">自己理解のためのエンタメ診断</p>
     </section>
   </main>
   <dialog id="line-dialog" class="dialog" aria-labelledby="line-dialog-title"><form method="dialog"><button class="dialog-close icon-button" aria-label="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><h2 id="line-dialog-title">LINE連携準備中</h2><button class="button button-ink">診断結果に戻る</button></form></dialog>

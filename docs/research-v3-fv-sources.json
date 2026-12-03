@@ -1,0 +1,494 @@
+{
+  "researchDate": "2026-12-03",
+  "researcher": "fv_research_v3",
+  "scope": "実サイトの診断LPファーストビューと開始導線",
+  "counts": {
+    "attemptedPages": 19,
+    "verifiedDiagnosisPages": 14,
+    "serviceFamilies": 13,
+    "excludedPages": 5,
+    "screenshotFiles": 39
+  },
+  "method": {
+    "browser": "Chromium via bundled Playwright",
+    "desktopViewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "mobileViewport": {
+      "width": 390,
+      "height": 844
+    },
+    "initialWait": "DOM content loaded then approximately 3.5 seconds; selected repeat captures approximately 5 seconds",
+    "noConversionMetricsMeasured": true,
+    "noAccountOrPersonalInformationSubmitted": true,
+    "noPurchasesOrPosts": true,
+    "interaction": "東京リベンジャーズで開始ボタンを押してQ1を確認。回答は送信していない。",
+    "limitations": [
+      "画像の中のCTAはスクリーンショットで読み取った。",
+      "モバイルCTA座標は今回の表示状態に限る。",
+      "LIONの初回はCookie表示が重なる。",
+      "一部追加取得はネットワークタイムアウトになったが、比較は最初に成功した実キャプチャに基づく。",
+      "ラブタイプの中央画像は今回の画面では未表示。",
+      "有効14ページのうちラブタイプ本体とモテタイプは同一サービス系統。"
+    ]
+  },
+  "sources": [
+    {
+      "id": "01-16personalities",
+      "name": "16Personalities 日本語",
+      "url": "https://www.16personalities.com/ja",
+      "finalUrl": "https://www.16personalities.com/ja",
+      "observedAt": "2026-12-03T10:38:57.624Z",
+      "httpStatus": 200,
+      "status": "verified-diagnosis-page",
+      "exclusionReason": null,
+      "screenshots": [
+        "docs/references-v3/fv/01-16personalities-desktop.png",
+        "docs/references-v3/fv/01-16personalities-mobile.png"
+      ],
+      "facts": {
+        "category": "性格診断",
+        "promise": "行動理由と自分への理解",
+        "hero": "同じ世界に役割の異なる5人。淡色背景に紫CTA。",
+        "resultTeaser": "複数の性格キャラクター",
+        "ctaLabel": "テストを受ける",
+        "ctaTopAt390x844": 270,
+        "timeSignal": "10分（FV本文）",
+        "questionSignal": null,
+        "socialComparisonSignal": "本日・国内・累計の診断回数と正確性評価を表示。自社表示でありCVRではない。"
+      },
+      "conversionHypothesis": "未知の自分への期待とキャラ世界が診断を始める動機になる。"
+    },
+    {
+      "id": "02-mgram",
+      "name": "mgram",
+      "url": "https://mgram.me/ja",
+      "finalUrl": "https://mgram.me/ja",
+      "observedAt": "2026-12-03T10:38:57.622Z",
+      "httpStatus": 200,
+      "status": "verified-diagnosis-page",
+      "exclusionReason": null,
+      "screenshots": [
+        "docs/references-v3/fv/02-mgram-desktop.png",
+        "docs/references-v3/fv/02-mgram-mobile.png"
+      ],
+      "facts": {
+        "category": "性格診断",
+        "promise": "自分を構成する8性格",
+        "hero": "色分けされた3×3の結果タグ見本を最初に置く。",
+        "resultTeaser": "性格ハッシュタグ8個を具体的に読める",
+        "ctaLabel": "👉エムグラム診断スタート",
+        "ctaTopAt390x844": 595,
+        "timeSignal": null,
+        "questionSignal": "FVでは総問数の表示なし。今回の画面ではQ1が下に続く。",
+        "socialComparisonSignal": "FVで比較相手や人数は見当たらない。"
+      },
+      "conversionHypothesis": "得られる結果の形式を先に理解でき、自分版を見たくなる。"
+    },
+    {
+      "id": "03-16test",
+      "name": "16TEST",
+      "url": "https://16test.uranaino.net/",
+      "finalUrl": "https://16test.uranaino.net/",
+      "observedAt": "2026-12-03T10:38:57.624Z",
+      "httpStatus": 200,
+      "status": "verified-diagnosis-page",
+      "exclusionReason": null,
+      "screenshots": [
+        "docs/references-v3/fv/03-16test-desktop.png",
+        "docs/references-v3/fv/03-16test-mobile.png"
+      ],
+      "facts": {
+        "category": "性格診断",
+        "promise": "得意・不得意を知り、仕事や恋愛へ使う",
+        "hero": "CTA下に複数動物の小世界。",
+        "resultTeaser": "16動物、下部に同タイプの有名人・キャラクターへの言及",
+        "ctaLabel": "診断スタート（約5分）",
+        "ctaTopAt390x844": 441,
+        "timeSignal": "約5分（ボタン内）",
+        "questionSignal": null,
+        "socialComparisonSignal": "下部に他者と共有して理解する提案。"
+      },
+      "conversionHypothesis": "自分がどの動物かという疑問と具体的な負担が一つのCTAにつながる。"
+    },
+    {
+      "id": "04-jobgram",
+      "name": "Jobgram",
+      "url": "https://jobgram.jp/",
+      "finalUrl": "https://jobgram.jp/",
+      "observedAt": "2026-12-03T10:39:02.726Z",
+      "httpStatus": 200,
+      "status": "verified-diagnosis-page",
+      "exclusionReason": null,
+      "screenshots": [
+        "docs/references-v3/fv/04-jobgram-desktop.png",
+        "docs/references-v3/fv/04-jobgram-mobile.png"
+      ],
+      "facts": {
+        "category": "性格・仕事診断",
+        "promise": "性格特性の可視化",
+        "hero": "黒背景、青緑のネットワーク模様と単独の大CTA。",
+        "resultTeaser": "下部で特徴ラベルとグラフ",
+        "ctaLabel": "性格診断をはじめる（無料）",
+        "ctaTopAt390x844": 452,
+        "timeSignal": "5分（見出し）",
+        "questionSignal": null,
+        "socialComparisonSignal": "下部の利用者の声に同僚との結果共有。"
+      },
+      "conversionHypothesis": "何を得るかと負担を明確にして迷いを減らす。無料・登録不要訴求は本案件には採用しない。"
+    },
+    {
+      "id": "05-flarune",
+      "name": "フラルネ 本当のジブンらしさ診断",
+      "url": "https://flarune.jp/realme/",
+      "finalUrl": null,
+      "observedAt": "2026-12-03T10:39:02.725Z",
+      "httpStatus": null,
+      "status": "excluded",
+      "exclusionReason": "DNS解決失敗。実物の診断FVを確認できず。",
+      "screenshots": [],
+      "facts": null,
+      "conversionHypothesis": null
+    },
+    {
+      "id": "06-kyusai",
+      "name": "スナックのママキャラ診断",
+      "url": "https://corporate.kyusai.co.jp/selfageism/snack/shindan/",
+      "finalUrl": "https://corporate.kyusai.co.jp/",
+      "observedAt": "2026-12-03T10:39:02.726Z",
+      "httpStatus": 200,
+      "status": "excluded",
+      "exclusionReason": "診断URLから企業トップへ転送。",
+      "screenshots": [
+        "docs/references-v3/fv/06-kyusai-desktop.png",
+        "docs/references-v3/fv/06-kyusai-mobile.png"
+      ],
+      "facts": null,
+      "conversionHypothesis": null
+    },
+    {
+      "id": "07-pokemon",
+      "name": "ポケモン自己分析",
+      "url": "https://www.pokemon.co.jp/corporate/job/pokemoncenter/special/",
+      "finalUrl": "https://recruit.pokemon.co.jp/pokemoncenter/",
+      "observedAt": "2026-12-03T10:39:08.373Z",
+      "httpStatus": 200,
+      "status": "excluded",
+      "exclusionReason": "診断URLから採用トップへ転送。",
+      "screenshots": [
+        "docs/references-v3/fv/07-pokemon-desktop.png",
+        "docs/references-v3/fv/07-pokemon-mobile.png"
+      ],
+      "facts": null,
+      "conversionHypothesis": null
+    },
+    {
+      "id": "08-careerindex",
+      "name": "キャリアインデックス適職診断",
+      "url": "https://careerindex.jp/promotion/res_tekishoku",
+      "finalUrl": "https://careerindex.jp/promotion/res_tekishoku",
+      "observedAt": "2026-12-03T10:39:08.373Z",
+      "httpStatus": 200,
+      "status": "verified-diagnosis-page",
+      "exclusionReason": null,
+      "screenshots": [
+        "docs/references-v3/fv/08-careerindex-desktop.png",
+        "docs/references-v3/fv/08-careerindex-mobile.png"
+      ],
+      "facts": {
+        "category": "適職診断",
+        "promise": "強みと向いている仕事",
+        "hero": "大きな適職診断タイトル、働く5人、ピンクCTA。",
+        "resultTeaser": "下部に3資質と診断結果サンプル",
+        "ctaLabel": "診断はこちら",
+        "ctaTopAt390x844": 532,
+        "timeSignal": "カンタン3分！（CTA直上）",
+        "questionSignal": null,
+        "socialComparisonSignal": "累計465万人・直近24時間の診断人数を自社表示。正当性や開始率は未検証。"
+      },
+      "conversionHypothesis": "得られるものを二つに絞った見出しと結果サンプルが具体的な期待を作る。"
+    },
+    {
+      "id": "09-testii-rpg",
+      "name": "TESTII RPG適職診断",
+      "url": "https://testiiapps.com/shindan/rpg",
+      "finalUrl": "https://testiiapps.com/shindan/rpg",
+      "observedAt": "2026-12-03T10:39:08.373Z",
+      "httpStatus": 200,
+      "status": "verified-diagnosis-page",
+      "exclusionReason": null,
+      "screenshots": [
+        "docs/references-v3/fv/09-testii-rpg-desktop.png",
+        "docs/references-v3/fv/09-testii-rpg-mobile.png"
+      ],
+      "facts": {
+        "category": "RPG職業キャラ診断",
+        "promise": "異世界での自分の職業",
+        "hero": "先頭に8人のアニメキャラクター集合。",
+        "resultTeaser": "8職業のキャラ紹介、相性、集計",
+        "ctaLabel": "診断を始める",
+        "ctaTopAt390x844": 1563,
+        "timeSignal": null,
+        "questionSignal": "FVでは未確認",
+        "socialComparisonSignal": "プレイ数・最多結果・相性の表示。"
+      },
+      "conversionHypothesis": "職業への期待は強いが、バッジや説明でCTAが下がる構造は開始までの距離を増やす可能性。"
+    },
+    {
+      "id": "10-chrono",
+      "name": "クロノリライト",
+      "url": "https://chrono-rewrite.com/",
+      "finalUrl": "https://chrono-rewrite.com/",
+      "observedAt": "2026-12-03T10:39:13.765Z",
+      "httpStatus": 200,
+      "status": "verified-diagnosis-page",
+      "exclusionReason": null,
+      "screenshots": [
+        "docs/references-v3/fv/10-chrono-desktop.png",
+        "docs/references-v3/fv/10-chrono-mobile.png"
+      ],
+      "facts": {
+        "category": "適職診断RPG",
+        "promise": "冒険の選択から才能・適職を知る",
+        "hero": "ピクセルの街、人物とロボット、金ロゴ。",
+        "resultTeaser": "下部に称号と7軸レーダーチャートの表示例",
+        "ctaLabel": "RPGをはじめる",
+        "ctaTopAt390x844": 662,
+        "timeSignal": "約10分（CTA直下）",
+        "questionSignal": null,
+        "socialComparisonSignal": "称号をシェアする案内は下部。"
+      },
+      "conversionHypothesis": "始める行為を世界への入場に感じさせる。結果名への好奇心は初期画面では弱め。"
+    },
+    {
+      "id": "11-mercari",
+      "name": "メルカリ10周年",
+      "url": "https://events.mercari.com/10th-anniversary/",
+      "finalUrl": "https://events.mercari.com/10th-anniversary/",
+      "observedAt": "2026-12-03T10:39:13.765Z",
+      "httpStatus": 404,
+      "status": "excluded",
+      "exclusionReason": "404。検索インデックスの診断説明と実アクセスの状態が異なる。",
+      "screenshots": [
+        "docs/references-v3/fv/11-mercari-desktop.png",
+        "docs/references-v3/fv/11-mercari-mobile.png"
+      ],
+      "facts": null,
+      "conversionHypothesis": null
+    },
+    {
+      "id": "12-lion",
+      "name": "ライオン オーラルアイテムナビ",
+      "url": "https://lidea.today/shindan/oralitemnavi_202611",
+      "finalUrl": "https://lidea.today/shindan/oralitemnavi_202611",
+      "observedAt": "2026-12-03T10:39:13.765Z",
+      "httpStatus": 200,
+      "status": "verified-diagnosis-page",
+      "exclusionReason": null,
+      "screenshots": [
+        "docs/references-v3/fv/12-lion-desktop.png",
+        "docs/references-v3/fv/12-lion-mobile.png"
+      ],
+      "facts": {
+        "category": "キャラクター性格・商品診断キャンペーン",
+        "promise": "性格16タイプと推奨オーラルアイテム",
+        "hero": "水色・泡・ちびまる子ちゃん群像。初回はCookie表示が下半分を覆う。",
+        "resultTeaser": "下部に献身家・芸術家・リーダー・分析家・プランナーの名前つき例",
+        "ctaLabel": "ログインしないでやってみる／ログイン（新規登録）してやってみる",
+        "ctaTopAt390x844": null,
+        "timeSignal": null,
+        "questionSignal": null,
+        "socialComparisonSignal": "あなたはどのタイプ？の問い。人気・人数表示は未確認。"
+      },
+      "conversionHypothesis": "既知キャラへの自己投影とタイプの名前が結果への期待を作る。分岐とCookie表示の影響は未計測。"
+    },
+    {
+      "id": "13-getters",
+      "name": "ゲッターズ飯田 五星三心占い",
+      "url": "https://getters-asahi.com/",
+      "finalUrl": "https://getters-asahi.com/",
+      "observedAt": "2026-12-03T10:40:23.637Z",
+      "httpStatus": 200,
+      "status": "verified-diagnosis-page",
+      "exclusionReason": null,
+      "screenshots": [
+        "docs/references-v3/fv/13-getters-desktop.png",
+        "docs/references-v3/fv/13-getters-mobile.png"
+      ],
+      "facts": {
+        "category": "占いタイプ診断",
+        "promise": "生年月日から自分の占いタイプを知る",
+        "hero": "桃色紙質感、開く本のアニメーション。",
+        "resultTeaser": "金銀の各タイプの書籍群",
+        "ctaLabel": "診断START",
+        "ctaTopAt390x844": 1125,
+        "timeSignal": "5秒で診断！（フォーム付近）",
+        "questionSignal": "生年月日の3項目。未入力。",
+        "socialComparisonSignal": "周りの人も診断する導線。"
+      },
+      "conversionHypothesis": "入力負担の小ささは参加しやすさにつながり得るが、演出がフォームを下へ押す。"
+    },
+    {
+      "id": "14-moshitabe",
+      "name": "VOCE もし食べ診断",
+      "url": "https://sp.i-voce.jp/special/moshi-tabe/",
+      "finalUrl": "https://sp.i-voce.jp/special/moshi-tabe/",
+      "observedAt": "2026-12-03T10:40:23.636Z",
+      "httpStatus": 200,
+      "status": "verified-diagnosis-page",
+      "exclusionReason": null,
+      "screenshots": [
+        "docs/references-v3/fv/14-moshitabe-desktop.png",
+        "docs/references-v3/fv/14-moshitabe-mobile.png"
+      ],
+      "facts": {
+        "category": "食べ物キャラ性格診断",
+        "promise": "自分を食べ物キャラに置き換える",
+        "hero": "黄色背景に食べ物キャラを散らし、中央白枠に問いと橙CTA。",
+        "resultTeaser": "スパゲティさん・サンドイッチさま等の名前を先出し",
+        "ctaLabel": "「もし食べ診断」を始める",
+        "ctaTopAt390x844": 502,
+        "timeSignal": null,
+        "questionSignal": "20問（下部説明）",
+        "socialComparisonSignal": "他の食べ物キャラとの相性を下部で案内。"
+      },
+      "conversionHypothesis": "結果の意外な命名が先に楽しく、自分に付く名前を知るために始めたくなる。"
+    },
+    {
+      "id": "15-lovetype",
+      "name": "LoveType16",
+      "url": "https://lovetype16.com/",
+      "finalUrl": "https://lovetype16.com/",
+      "observedAt": "2026-12-03T10:40:23.637Z",
+      "httpStatus": 403,
+      "status": "excluded",
+      "exclusionReason": "Cloudflare 403。回避していない。",
+      "screenshots": [
+        "docs/references-v3/fv/15-lovetype-desktop.png",
+        "docs/references-v3/fv/15-lovetype-mobile.png"
+      ],
+      "facts": null,
+      "conversionHypothesis": null
+    },
+    {
+      "id": "16-tokyorevengers",
+      "name": "東京リベンジャーズ 相棒診断",
+      "url": "https://tokyo-revengers-anime.com/app/shindan/",
+      "finalUrl": "https://tokyo-revengers-anime.com/app/shindan/",
+      "observedAt": "2026-12-03T10:40:28.884Z",
+      "httpStatus": 200,
+      "status": "verified-diagnosis-page",
+      "exclusionReason": null,
+      "screenshots": [
+        "docs/references-v3/fv/16-tokyorevengers-desktop.png",
+        "docs/references-v3/fv/16-tokyorevengers-mobile-settled.png",
+        "docs/references-v3/fv/16-tokyorevengers-mobile.png",
+        "docs/references-v3/fv/16-tokyorevengers-question1.png"
+      ],
+      "facts": {
+        "category": "アニメ相棒診断キャンペーン",
+        "promise": "自分の運命の相棒キャラクターを見つける",
+        "hero": "黒赤白、巨大な顔と前景の主人公を重ねる。",
+        "resultTeaser": "既知キャラの顔。公式告知では対象14人。",
+        "ctaLabel": "診断を開始する",
+        "ctaTopAt390x844": 545,
+        "timeSignal": null,
+        "questionSignal": "全5問。開始後Q1に1/5を確認。",
+        "socialComparisonSignal": "下部にXシェアのキャンペーン。投稿していない。"
+      },
+      "conversionHypothesis": "既知キャラと自分との関係への期待がCTAを支える。オリジナルIPでは名前や行動の補助が必要。"
+    },
+    {
+      "id": "17-motetype",
+      "name": "ABEMA モテタイプ16診断",
+      "url": "https://lovetype16.jp/motetype16",
+      "finalUrl": "https://lovetype16.jp/motetype16",
+      "observedAt": "2026-12-03T10:40:28.884Z",
+      "httpStatus": 200,
+      "status": "verified-diagnosis-page",
+      "exclusionReason": null,
+      "screenshots": [
+        "docs/references-v3/fv/17-motetype-desktop.png",
+        "docs/references-v3/fv/17-motetype-mobile-settled.png",
+        "docs/references-v3/fv/17-motetype-mobile.png"
+      ],
+      "facts": {
+        "category": "恋愛キャラ診断キャンペーン",
+        "promise": "恋愛アプローチと対応タイプ",
+        "hero": "紫地に金装飾。16人の小さなキャラを集め、黄CTAを直下へ置く。",
+        "resultTeaser": "16タイプの集合イラスト",
+        "ctaLabel": "診断を始める（全8問）",
+        "ctaTopAt390x844": 585,
+        "timeSignal": "1分程度（CTA直下）",
+        "questionSignal": "全8問（ボタン内）",
+        "socialComparisonSignal": "SNSアイコンはあるが開始率表示はない。"
+      },
+      "conversionHypothesis": "キャラの豊富さと負担の具体性を一画面にまとめることで選びたい気持ちを保てる。"
+    },
+    {
+      "id": "18-fantasy",
+      "name": "適職診断ファンタジーRPGの職業編",
+      "url": "https://xn--rpg-hu8fl69ioimtgk.com/",
+      "finalUrl": "https://xn--rpg-hu8fl69ioimtgk.com/",
+      "observedAt": "2026-12-03T10:40:28.884Z",
+      "httpStatus": 200,
+      "status": "verified-diagnosis-page",
+      "exclusionReason": null,
+      "screenshots": [
+        "docs/references-v3/fv/18-fantasy-desktop.png",
+        "docs/references-v3/fv/18-fantasy-mobile.png"
+      ],
+      "facts": {
+        "category": "RPG職業診断",
+        "promise": "異世界での職業・年収・就職方法",
+        "hero": "文字・広告・前置きが主で、初期画面に開始CTAはない。",
+        "resultTeaser": "約50職業の長い一覧",
+        "ctaLabel": "お手軽版／精度重視版",
+        "ctaTopAt390x844": 2391,
+        "timeSignal": null,
+        "questionSignal": "FVでは未確認",
+        "socialComparisonSignal": "職業比較はできるが人数等は未確認。"
+      },
+      "conversionHypothesis": "設定はユニークだが前置きの長さと入口分岐は開始判断を遅らせる可能性。"
+    },
+    {
+      "id": "19-lovetypejp",
+      "name": "ラブタイプ診断",
+      "url": "https://lovetype16.jp/",
+      "finalUrl": "https://lovetype16.jp/",
+      "observedAt": "2026-12-03",
+      "httpStatus": 200,
+      "status": "verified-diagnosis-page",
+      "exclusionReason": null,
+      "screenshots": [
+        "docs/references-v3/fv/19-lovetypejp-desktop.png",
+        "docs/references-v3/fv/19-lovetypejp-mobile-settled.png"
+      ],
+      "facts": {
+        "category": "恋愛タイプ診断",
+        "promise": "16キャラクターで恋愛タイプと相性がわかる",
+        "hero": "桃色の大CTA。今回の撮影では中央キャラ未表示で余白になった。",
+        "resultTeaser": "下部にボス猫・隠れベイビーなど名前つき8例",
+        "ctaLabel": "診断する 全12問 / 全6問",
+        "ctaTopAt390x844": 566,
+        "timeSignal": "数分程度（下部FAQ）",
+        "questionSignal": "ボタンは12/6問、本文は6/18問で不一致。",
+        "socialComparisonSignal": "累計1億回と自社表示。検証済みの人気指標や開始率ではない。"
+      },
+      "conversionHypothesis": "命名は比較したくなる材料だが、複数診断入口と表示不一致は本案件で避けたい。"
+    }
+  ],
+  "additionalPrimarySources": [
+    {
+      "url": "https://tokyo-revengers-anime.com/news/archives/5216",
+      "use": "相棒診断が全5問・14キャラである公式告知。診断の現在のQ1でも1/5を確認。"
+    },
+    {
+      "url": "https://corporate.kyusai.co.jp/wp/wp-content/uploads/2025/04/QSAI_PRESS_RELEASE_250415-%E2%91%A1.pdf",
+      "use": "過去の診断の存在確認のみ。現行FVの比較件数には含めない。"
+    }
+  ],
+  "recommendedConcept": "A：仕事中のあなた、じつは何者？ / 名前つき4結果 / 20問・全16タイプ / 自分の裏タイプを診断",
+  "appFilesModified": []
+}
