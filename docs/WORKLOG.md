@@ -34,5 +34,8 @@
 
 ## 公開作業
 - GitHubアカウント159265moneys、リポジトリ名uratekisei-diagnosisで新規公開。
-- GitHub Pages: mainブランチのルート。現在公開準備中。
-- ローカルHTTPサーバー session23943 port8788。公開確認後に停止。
+- GitHub Pages: mainブランチのルート。
+- 公開URL: https://159265moneys.github.io/uratekisei-diagnosis/
+- 広告一覧: https://159265moneys.github.io/uratekisei-diagnosis/ads/
+- 公開リポジトリ: https://github.com/159265moneys/uratekisei-diagnosis
+- ローカルプレビューは port8788。公開確認後に停止。
