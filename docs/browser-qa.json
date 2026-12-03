@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "checks": [
+    "partial reload resumes",
+    "20 answered reload preserves completion",
+    "exit/cancel/Escape is stable across reopen",
+    "20 answers → animated analysis → expected result",
+    "blurred details excluded from accessibility tree",
+    "placeholder LINE CTA returns to result",
+    "share copies correct deep link",
+    "keyboard selection waits for explicit Enter",
+    "all 16 results fit 320/390/768/1440px",
+    "invalid result code falls back to home",
+    "reduced-motion flow completes",
+    "all 16 title/portrait pairs remain separate at 320/390/768/1440px"
+  ],
+  "errors": [],
+  "checkedAt": "2026-12-03T09:09:36.191Z"
+}

@@ -1,0 +1,68 @@
+{
+  "assets": [
+    {
+      "id": "feed-01",
+      "title": "任務と評価",
+      "width": 1080,
+      "height": 1350,
+      "file": "exports/feed-01.png"
+    },
+    {
+      "id": "feed-02",
+      "title": "助かったの代償",
+      "width": 1080,
+      "height": 1350,
+      "file": "exports/feed-02.png"
+    },
+    {
+      "id": "feed-03",
+      "title": "まだ機密",
+      "width": 1080,
+      "height": 1350,
+      "file": "exports/feed-03.png"
+    },
+    {
+      "id": "carousel-01",
+      "title": "裏の顔",
+      "width": 1080,
+      "height": 1080,
+      "file": "exports/carousel-01.png"
+    },
+    {
+      "id": "carousel-02",
+      "title": "もちもち密偵",
+      "width": 1080,
+      "height": 1080,
+      "file": "exports/carousel-02.png"
+    },
+    {
+      "id": "carousel-03",
+      "title": "不憫な忠犬",
+      "width": 1080,
+      "height": 1080,
+      "file": "exports/carousel-03.png"
+    },
+    {
+      "id": "carousel-04",
+      "title": "ローマの番長",
+      "width": 1080,
+      "height": 1080,
+      "file": "exports/carousel-04.png"
+    },
+    {
+      "id": "carousel-05",
+      "title": "次の職場へ",
+      "width": 1080,
+      "height": 1080,
+      "file": "exports/carousel-05.png"
+    },
+    {
+      "id": "og",
+      "title": "その才能、まだ機密。",
+      "width": 1200,
+      "height": 630,
+      "file": "exports/og-image.png"
+    }
+  ],
+  "contactSheet": "exports/contact-sheet.png"
+}

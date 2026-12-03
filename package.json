@@ -1,0 +1,12 @@
+{
+  "name": "uratekisei-diagnosis",
+  "version": "1.0.0",
+  "private": true,
+  "description": "20問・16タイプの裏適性診断とMeta広告クリエイティブ",
+  "scripts": {
+    "dev": "python3 -m http.server 8788 --bind 127.0.0.1",
+    "test": "node --test tests/scoring.test.mjs",
+    "test:browser": "node scripts/browser-qa.cjs",
+    "export:ads": "node scripts/export-ads.cjs"
+  }
+}

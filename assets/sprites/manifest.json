@@ -1,0 +1,221 @@
+{
+  "format": "rgba-png",
+  "width": 1254,
+  "height": 1254,
+  "columns": 2,
+  "rows": 2,
+  "cellWidth": 627,
+  "cellHeight": 627,
+  "cssBackgroundSize": "200% 200%",
+  "generation": "Built-in image_gen, transparent_background: true",
+  "sheets": [
+    {
+      "sheet": 0,
+      "file": "agents-0.png",
+      "source": "../source/agents-0-original.png",
+      "characters": [
+        {
+          "id": 0,
+          "name": "ぺこぺこ無双",
+          "row": 0,
+          "column": 0,
+          "x": 0,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "0% 0%"
+        },
+        {
+          "id": 1,
+          "name": "不憫な忠犬",
+          "row": 0,
+          "column": 1,
+          "x": 627,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "100% 0%"
+        },
+        {
+          "id": 2,
+          "name": "おかん司令官",
+          "row": 1,
+          "column": 0,
+          "x": 0,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "0% 100%"
+        },
+        {
+          "id": 3,
+          "name": "にこにこ曲者",
+          "row": 1,
+          "column": 1,
+          "x": 627,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "100% 100%"
+        }
+      ],
+      "webFile": "agents-0.webp"
+    },
+    {
+      "sheet": 1,
+      "file": "agents-1.png",
+      "source": "../source/agents-1-original.png",
+      "characters": [
+        {
+          "id": 4,
+          "name": "ローマの番長",
+          "row": 0,
+          "column": 0,
+          "x": 0,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "0% 0%"
+        },
+        {
+          "id": 5,
+          "name": "もちもち密偵",
+          "row": 0,
+          "column": 1,
+          "x": 627,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "100% 0%"
+        },
+        {
+          "id": 6,
+          "name": "キーボード救援隊",
+          "row": 1,
+          "column": 0,
+          "x": 0,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "0% 100%"
+        },
+        {
+          "id": 7,
+          "name": "潜入スーツ",
+          "row": 1,
+          "column": 1,
+          "x": 627,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "100% 100%"
+        }
+      ],
+      "webFile": "agents-1.webp"
+    },
+    {
+      "sheet": 2,
+      "file": "agents-2.png",
+      "source": "../source/agents-2-original.png",
+      "characters": [
+        {
+          "id": 8,
+          "name": "三つ編み女帝",
+          "row": 0,
+          "column": 0,
+          "x": 0,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "0% 0%"
+        },
+        {
+          "id": 9,
+          "name": "恋する影武者",
+          "row": 0,
+          "column": 1,
+          "x": 627,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "100% 0%"
+        },
+        {
+          "id": 10,
+          "name": "即決の荒武者",
+          "row": 1,
+          "column": 0,
+          "x": 0,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "0% 100%"
+        },
+        {
+          "id": 11,
+          "name": "無言の仕事人",
+          "row": 1,
+          "column": 1,
+          "x": 627,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "100% 100%"
+        }
+      ],
+      "webFile": "agents-2.webp"
+    },
+    {
+      "sheet": 3,
+      "file": "agents-3.png",
+      "source": "../source/agents-3-original.png",
+      "characters": [
+        {
+          "id": 12,
+          "name": "砂漠のビッグパパ",
+          "row": 0,
+          "column": 0,
+          "x": 0,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "0% 0%"
+        },
+        {
+          "id": 13,
+          "name": "純白のツンデレ",
+          "row": 0,
+          "column": 1,
+          "x": 627,
+          "y": 0,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "100% 0%"
+        },
+        {
+          "id": 14,
+          "name": "参謀じいや",
+          "row": 1,
+          "column": 0,
+          "x": 0,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "0% 100%"
+        },
+        {
+          "id": 15,
+          "name": "コワモテ世話役",
+          "row": 1,
+          "column": 1,
+          "x": 627,
+          "y": 627,
+          "width": 627,
+          "height": 627,
+          "backgroundPosition": "100% 100%"
+        }
+      ],
+      "webFile": "agents-3.webp"
+    }
+  ]
+}
