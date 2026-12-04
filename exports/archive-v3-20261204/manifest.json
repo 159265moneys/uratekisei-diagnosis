@@ -1,0 +1,69 @@
+{
+  "version": 3,
+  "assets": [
+    {
+      "id": "feed-01",
+      "title": "不憫な忠犬｜実力と扱い",
+      "width": 1080,
+      "height": 1350,
+      "file": "exports/feed-01.png"
+    },
+    {
+      "id": "feed-02",
+      "title": "もちもち密偵｜段取りが武器",
+      "width": 1080,
+      "height": 1350,
+      "file": "exports/feed-02.png"
+    },
+    {
+      "id": "feed-03",
+      "title": "仕事中のあなた、じつは何者？",
+      "width": 1080,
+      "height": 1350,
+      "file": "exports/feed-03.png"
+    },
+    {
+      "id": "carousel-01",
+      "title": "あなたは、どのタイプ？",
+      "width": 1080,
+      "height": 1080,
+      "file": "exports/carousel-01.png"
+    },
+    {
+      "id": "carousel-02",
+      "title": "もちもち密偵の人物像",
+      "width": 1080,
+      "height": 1080,
+      "file": "exports/carousel-02.png"
+    },
+    {
+      "id": "carousel-03",
+      "title": "もちもち密偵の武器と適職",
+      "width": 1080,
+      "height": 1080,
+      "file": "exports/carousel-03.png"
+    },
+    {
+      "id": "carousel-04",
+      "title": "不憫な忠犬の武器と適職",
+      "width": 1080,
+      "height": 1080,
+      "file": "exports/carousel-04.png"
+    },
+    {
+      "id": "carousel-05",
+      "title": "20問で裏タイプと適職へ",
+      "width": 1080,
+      "height": 1080,
+      "file": "exports/carousel-05.png"
+    },
+    {
+      "id": "og",
+      "title": "仕事中のあなた、じつは何者？",
+      "width": 1200,
+      "height": 630,
+      "file": "exports/og-image.png"
+    }
+  ],
+  "contactSheet": "exports/contact-sheet.png"
+}
