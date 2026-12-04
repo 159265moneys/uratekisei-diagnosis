@@ -1,16 +1,16 @@
 {
-  "version": 4,
+  "version": 5,
   "assets": [
     {
       "id": "feed-01",
-      "title": "説明は機密。締切は本日。",
+      "title": "転職したい。でも、何に？",
       "width": 1080,
       "height": 1350,
       "file": "exports/feed-01.png"
     },
     {
       "id": "feed-02",
-      "title": "休んだら、正体がバレた。",
+      "title": "私の強みは、えーっと……。",
       "width": 1080,
       "height": 1350,
       "file": "exports/feed-02.png"
@@ -24,39 +24,45 @@
     },
     {
       "id": "carousel-01",
-      "title": "定時で帰る、あの人の正体。",
+      "title": "転職したい。でも、何ができる？",
       "width": 1080,
       "height": 1080,
       "file": "exports/carousel-01.png"
     },
     {
       "id": "carousel-02",
-      "title": "明日の資料、昨日できてます。",
+      "title": "やってきたのは、手配と確認ばかり。",
       "width": 1080,
       "height": 1080,
       "file": "exports/carousel-02.png"
     },
     {
       "id": "carousel-03",
-      "title": "みんなが頼む前に。",
+      "title": "日程・人・モノをつなぐ。それは、「段取り」の力。",
       "width": 1080,
       "height": 1080,
       "file": "exports/carousel-03.png"
     },
     {
       "id": "carousel-04",
-      "title": "そして、休暇の日。",
+      "title": "その力が活きる仕事に、営業支援という候補。",
       "width": 1080,
       "height": 1080,
       "file": "exports/carousel-04.png"
     },
     {
       "id": "carousel-05",
-      "title": "あなたが休んだら、何が止まる？",
+      "title": "あなたの強みは、どの仕事で活きる？",
       "width": 1080,
       "height": 1080,
       "file": "exports/carousel-05.png"
     }
   ],
-  "contactSheet": "exports/contact-sheet.png"
+  "contactSheet": "exports/contact-sheet.png",
+  "preservedAssets": [
+    {
+      "id": "feed-03",
+      "sha256": "ae77605b612b4d4601bda4215639c26ed9f43e898b0af022fe9299be21a039e1"
+    }
+  ]
 }

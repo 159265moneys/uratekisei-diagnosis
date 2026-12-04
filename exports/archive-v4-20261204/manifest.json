@@ -1,0 +1,62 @@
+{
+  "version": 4,
+  "assets": [
+    {
+      "id": "feed-01",
+      "title": "説明は機密。締切は本日。",
+      "width": 1080,
+      "height": 1350,
+      "file": "exports/feed-01.png"
+    },
+    {
+      "id": "feed-02",
+      "title": "休んだら、正体がバレた。",
+      "width": 1080,
+      "height": 1350,
+      "file": "exports/feed-02.png"
+    },
+    {
+      "id": "feed-03",
+      "title": "どうしろと。",
+      "width": 1080,
+      "height": 1350,
+      "file": "exports/feed-03.png"
+    },
+    {
+      "id": "carousel-01",
+      "title": "定時で帰る、あの人の正体。",
+      "width": 1080,
+      "height": 1080,
+      "file": "exports/carousel-01.png"
+    },
+    {
+      "id": "carousel-02",
+      "title": "明日の資料、昨日できてます。",
+      "width": 1080,
+      "height": 1080,
+      "file": "exports/carousel-02.png"
+    },
+    {
+      "id": "carousel-03",
+      "title": "みんなが頼む前に。",
+      "width": 1080,
+      "height": 1080,
+      "file": "exports/carousel-03.png"
+    },
+    {
+      "id": "carousel-04",
+      "title": "そして、休暇の日。",
+      "width": 1080,
+      "height": 1080,
+      "file": "exports/carousel-04.png"
+    },
+    {
+      "id": "carousel-05",
+      "title": "あなたが休んだら、何が止まる？",
+      "width": 1080,
+      "height": 1080,
+      "file": "exports/carousel-05.png"
+    }
+  ],
+  "contactSheet": "exports/contact-sheet.png"
+}

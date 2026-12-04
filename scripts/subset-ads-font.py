@@ -12,6 +12,6 @@ font = subset.load_font(str(root / 'assets/source/NotoSansJP.ttf'), options)
 subsetter = subset.Subsetter(options=options)
 subsetter.populate(text=text)
 subsetter.subset(font)
-destination = root / 'assets/fonts/NotoSansJP-Ads-v4.woff2'
+destination = root / 'assets/fonts/NotoSansJP-Ads-v5.woff2'
 subset.save_font(font, str(destination), options)
 print(f'{destination.name}: {destination.stat().st_size:,} bytes')
